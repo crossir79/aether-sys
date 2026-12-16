@@ -1,0 +1,24 @@
+# local / internal
+.workbuddy/
+.sandbox/
+.idea/
+.vscode/
+
+# dependencies
+node_modules/
+_qa/node_modules/
+
+# internal notes, credentials & backups (not part of the public release)
+授权信息.txt
+修改建议.md
+_src/_archive/
+_qa/_archive/
+
+# QA artifacts & screenshots
+/shot_*.png
+_qa/*.png
+_qa/*.jpg
+_qa/*.webp
+_qa/*.miora
+*.miora
+*.log

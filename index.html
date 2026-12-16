@@ -1,0 +1,1728 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="author" content="WangZhenlin">
+<meta name="copyright" content="WangZhenlin">
+<meta name="description" content="AETHER-SYS：复古 CRT 终端密码破解小游戏 — 随机无限题目、智力调节难度、括号技巧、连胜计分与每日挑战，电脑与手机自适应。作者 WangZhenlin">
+<title>AETHER-SYS · 复古终端密码破解 · 作者 WangZhenlin</title>
+<style>
+/* Share Tech Mono Regular (SIL Open Font License 1.1, Copyright (c) 2012 Carrois Type Design, Ralph du Carrois) — 见 OFL-ShareTechMono.txt */
+@font-face{
+  font-family:'Share Tech Mono';
+  src:url(data:font/woff2;base64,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) format('woff2');
+  font-weight:400; font-style:normal; font-display:swap;
+}
+*{box-sizing:border-box}
+.compat-tip{
+  position:relative; z-index:99; margin:8px 8px 0; padding:10px 12px; border-radius:8px;
+  background:#1d1409; border:1px solid rgba(255,180,80,.6); color:#ffe0b0;
+  font:13px/1.55 system-ui,"Microsoft YaHei",sans-serif;
+}
+html,body{height:100%}
+body{
+  margin:0;
+  background:
+    radial-gradient(900px 520px at 50% 24%, rgba(34,72,50,.40), transparent 70%),
+    radial-gradient(1400px 900px at 50% 50%, #0e1511 0%, #070b08 55%, #030504 100%);
+  color:#cfe2d5;
+  font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;
+  overflow:hidden;
+  -webkit-user-select:none; user-select:none;
+}
+#stage{position:fixed; top:0; right:0; bottom:0; left:0; inset:0; display:flex; align-items:center; justify-content:center;}
+#unit{flex:0 0 auto; display:flex; flex-direction:column; align-items:center; gap:14px; transform-origin:center center;}
+
+/* ---------------- CRT housing ---------------- */
+.bezel{
+  position:relative;
+  padding:24px 28px 36px;
+  border-radius:36px;
+  background:linear-gradient(155deg,#353c36 0%,#1e241f 38%,#121613 78%,#0b0e0c 100%);
+  box-shadow:
+    0 40px 80px rgba(0,0,0,.72),
+    0 10px 20px rgba(0,0,0,.5),
+    inset 0 1px 0 rgba(255,255,255,.09),
+    inset 0 -4px 10px rgba(0,0,0,.65),
+    inset 0 0 0 2px rgba(0,0,0,.5),
+    0 0 90px rgba(61,255,122,.06);
+}
+.bezel::before{
+  content:""; position:absolute; top:12px; right:12px; bottom:12px; left:12px; inset:12px; border-radius:28px; pointer-events:none;
+  box-shadow:inset 0 2px 6px rgba(0,0,0,.85), inset 0 -1px 0 rgba(255,255,255,.05);
+}
+.pwr{
+  position:absolute; right:40px; bottom:8px;
+  display:flex; align-items:center; gap:8px;
+  padding:4px 2px; margin:0; border:0; background:transparent;
+  cursor:pointer; color:#5f6d63;
+  font:600 9px/1 system-ui,sans-serif; letter-spacing:.24em;
+}
+.pwr:focus{ outline:none; }
+.pwr-led{
+  width:9px; height:9px; border-radius:50%;
+  background:#5dff92;
+  box-shadow:0 0 8px #5dff92, 0 0 20px rgba(93,255,146,.7);
+  transition:background .12s, box-shadow .12s;
+}
+.pwr:hover .pwr-led{ background:#a8ffc6; }
+body.power-off .pwr{ color:#3a463d; }
+body.power-off .pwr-led{ background:#26332b; box-shadow:none; }
+.brandplate{
+  position:absolute; left:42px; bottom:10px;
+  font:600 10px/1 system-ui,sans-serif; letter-spacing:.26em; color:#5a675d;
+  text-shadow:0 1px 0 rgba(0,0,0,.7);
+}
+
+/* ---------------- screen ---------------- */
+.screen{
+  --phos:#4cff89;
+  --phos-glow:rgba(76,255,137,.6);
+  --ink:#03120a;
+  --row:1.28em;
+  position:relative;
+  font-family:'Share Tech Mono','Consolas','Cascadia Mono','Menlo','Courier New',monospace;
+  font-size:22px;
+  line-height:1.28;
+  color:var(--phos);
+  background:radial-gradient(ellipse at 50% 38%, #0e2b1b 0%, #071b0f 46%, #030c06 100%);
+  padding:1.3em 1.8em 1.5em 1.8em;
+  border-radius:22px;
+  overflow:hidden;
+  box-shadow:
+    0 0 0 3px #050806,
+    0 0 0 5px #2a312b,
+    inset 0 0 70px rgba(0,0,0,.82),
+    inset 0 0 18px rgba(0,0,0,.9),
+    0 0 70px rgba(61,255,122,.10);
+  cursor:default;
+}
+.screen.off{ background:radial-gradient(ellipse at 50% 38%, #09130d 0%, #050a06 46%, #020403 100%); }
+.screen.off .crt{ opacity:0; }
+.screen.off .scan{ opacity:0; }
+.screen.off .glass{ opacity:.45; }
+.crt{
+  position:relative; z-index:1;
+  min-width:67ch;
+  text-shadow:0 0 1px rgba(200,255,225,.9), 0 0 6px rgba(76,255,137,.58), 0 0 18px rgba(76,255,137,.28);
+  transition:opacity .1s;
+}
+.crt.boot{ animation:bootflick .42s linear 1; }
+@keyframes bootflick{
+  0%{opacity:0} 12%{opacity:.7} 20%{opacity:.15} 34%{opacity:.9}
+  45%{opacity:.4} 60%{opacity:1} 70%{opacity:.78} 100%{opacity:1}
+}
+.hdr > div{ height:var(--row); line-height:var(--row); white-space:pre; }
+.hdr .blank{ height:var(--row); }
+.body{ position:relative; min-height:calc(17 * var(--row)); }
+.gline{ display:flex; height:var(--row); line-height:var(--row); white-space:pre;
+  animation:rowin .12s step-end both; animation-delay:calc(var(--r, 0) * 13ms); }
+@keyframes rowin{ 0%{opacity:0} 100%{opacity:1} }
+.addr{ flex:0 0 6ch; width:6ch; }
+.sp{ flex:0 0 1ch; }
+.gap3{ flex:0 0 3ch; }
+.cells{ flex:0 0 12ch; display:flex; }
+.cell{ flex:0 0 1ch; width:1ch; height:var(--row); line-height:var(--row); text-align:center; }
+.cell.hl{
+  background:var(--phos); color:var(--ink);
+  text-shadow:none;
+  box-shadow:0 0 10px rgba(76,255,137,.8);
+}
+.log{
+  position:absolute; left:43ch; top:calc(9 * var(--row));
+  width:24ch; height:calc(8 * var(--row)); overflow:hidden;
+  display:flex; flex-direction:column; justify-content:flex-end;
+}
+.logline{ flex:0 0 var(--row); height:var(--row); line-height:var(--row); white-space:pre; overflow:hidden; }
+.blk{
+  display:inline-block; width:.6em; height:.92em; vertical-align:-.1em;
+  background:var(--phos); box-shadow:0 0 8px var(--phos-glow);
+  animation:blink 1.05s steps(1) infinite;
+}
+@keyframes blink{ 0%,55%{opacity:1} 56%,100%{opacity:0} }
+.sq{
+  display:inline-block; width:.64em; height:.78em; margin-right:.36em; vertical-align:-.06em;
+  background:var(--phos); box-shadow:0 0 8px var(--phos-glow);
+}
+
+/* ---------------- overlays ---------------- */
+.scan{
+  position:absolute; top:0; right:0; bottom:0; left:0; inset:0; z-index:3; pointer-events:none; border-radius:inherit;
+  background:repeating-linear-gradient(180deg, rgba(0,0,0,.16) 0px, rgba(0,0,0,.16) 1px, transparent 1px, transparent 3px);
+  mix-blend-mode:multiply;
+  transition:opacity .15s;
+}
+.glass{
+  position:absolute; top:0; right:0; bottom:0; left:0; inset:0; z-index:4; pointer-events:none; border-radius:inherit;
+  background:
+    radial-gradient(ellipse 60% 42% at 68% 8%, rgba(190,255,215,.09), transparent 70%),
+    radial-gradient(ellipse at 50% 46%, transparent 55%, rgba(0,0,0,.4) 100%);
+  transition:opacity .15s;
+}
+.overlay{
+  position:absolute; top:-.2em; right:-.2em; bottom:-.2em; left:-.2em; inset:-.2em; z-index:6;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.8em;
+  background:rgba(2,10,5,.9);
+  opacity:0; pointer-events:none; transition:opacity .18s;
+  font-family:'Share Tech Mono',monospace; text-align:center;
+}
+.overlay.show{ opacity:1; pointer-events:auto; }
+.ov-big{
+  font-size:1.7em; letter-spacing:.12em; color:#b9ffd0;
+  padding:.26em .85em; border:2px solid var(--phos);
+  text-shadow:0 0 10px rgba(61,255,122,.9), 0 0 26px rgba(61,255,122,.5);
+  box-shadow:0 0 22px rgba(61,255,122,.35), inset 0 0 18px rgba(61,255,122,.15);
+}
+.ov-big.bad{
+  color:#ffb37a; border-color:#ff8c42;
+  text-shadow:0 0 10px rgba(255,140,66,.9);
+  box-shadow:0 0 22px rgba(255,140,66,.3), inset 0 0 18px rgba(255,140,66,.12);
+}
+.ov-sub{
+  font-family:system-ui,"Microsoft YaHei",sans-serif;
+  font-size:13px; color:#9fd7b4; letter-spacing:.06em; text-shadow:none;
+}
+.ov-sub b{ color:#c6ffdb; font-weight:600; }
+
+/* ---------------- HUD ---------------- */
+.hud{ width:100%; display:flex; flex-direction:column; gap:8px; padding:0 6px; }
+.intpanel{
+  --ip:#4cff89; --ipglow:rgba(76,255,137,.55);
+  display:flex; align-items:center; gap:8px 8px; flex-wrap:wrap;
+  padding:8px 14px; border-radius:8px;
+  background:linear-gradient(180deg,#08190e 0%,#040d07 100%);
+  border:1px solid rgba(76,255,137,.26);
+  box-shadow:inset 0 0 22px rgba(0,0,0,.55), 0 0 22px rgba(76,255,137,.05);
+  font-family:'Share Tech Mono','Consolas','Cascadia Mono',monospace;
+  color:var(--ip); font-size:13px; letter-spacing:.04em;
+}
+.int-tag{ color:#9dffbf; white-space:nowrap; text-shadow:0 0 8px rgba(76,255,137,.5); }
+.int-tag small{ font:500 10px/1 system-ui,"Microsoft YaHei",sans-serif; letter-spacing:.14em; color:#6fae86; margin-left:7px; }
+.intbtn{
+  width:42px; height:42px; padding:0; border-radius:6px;
+  display:inline-flex; align-items:center; justify-content:center;
+  font:700 20px/1 'Share Tech Mono','Consolas',monospace;
+  color:#baffd2; background:rgba(76,255,137,.08);
+  border:1px solid rgba(76,255,137,.4); cursor:pointer;
+  box-shadow:0 0 0 1px rgba(0,0,0,.6), inset 0 0 8px rgba(0,0,0,.4);
+  touch-action:manipulation; -webkit-tap-highlight-color:transparent;
+  transition:background .12s, color .12s, box-shadow .12s;
+}
+.intbtn:hover{ background:rgba(76,255,137,.2); box-shadow:0 0 10px rgba(76,255,137,.25), inset 0 0 8px rgba(0,0,0,.4); }
+.intbtn:active{ background:var(--ip); color:#02130a; }
+.intbtn:disabled{ opacity:.28; cursor:default; background:transparent; box-shadow:none; }
+.intblocks{ display:flex; gap:4px; padding:3px 2px; border-radius:4px; outline:none; touch-action:none; }
+.intblocks:focus-visible{ box-shadow:0 0 0 2px rgba(76,255,137,.45); }
+.intblk{
+  width:22px; height:34px; padding:0; border-radius:3px; cursor:pointer;
+  background:rgba(76,255,137,.05); border:1px solid rgba(76,255,137,.28);
+  touch-action:manipulation; -webkit-tap-highlight-color:transparent;
+  transition:background .1s, box-shadow .1s;
+}
+.intblk:hover{ background:rgba(76,255,137,.2); }
+.intblk.on{ background:var(--ip); border-color:var(--ip); box-shadow:0 0 9px var(--ipglow); }
+.int-read{ white-space:nowrap; color:#9dffbf; }
+.int-read b{ color:#e0ffe9; font-size:16px; margin-left:4px; }
+.int-sub{ color:#7fc79a; font-size:11.5px; font-family:system-ui,"Microsoft YaHei",sans-serif; margin-left:7px; }
+.int-side{ color:#5e7f6c; font-family:system-ui,"Microsoft YaHei",sans-serif; font-size:11px; margin-left:auto; white-space:nowrap; }
+.hud-row{ display:flex; align-items:center; gap:8px 14px; flex-wrap:wrap; justify-content:space-between; }
+.brand{ font-weight:700; letter-spacing:.14em; font-size:14px; color:#9ee7b5; white-space:nowrap; }
+.brand span{ color:#5d796a; font-weight:500; letter-spacing:.2em; margin-left:8px; font-size:11px; }
+.stats{ display:flex; gap:18px; font-size:12.5px; color:#7fa58d; white-space:nowrap; }
+.stats b{ color:#c7f2d6; font-weight:600; margin-left:4px; font-variant-numeric:tabular-nums; }
+.hbtn{
+  font:inherit; font-size:12px; color:#a9dfbd; background:rgba(61,255,122,.06);
+  border:1px solid rgba(61,255,122,.28); border-radius:6px; padding:4px 12px;
+  cursor:pointer; letter-spacing:.05em; white-space:nowrap;
+}
+.hbtn:hover{ background:rgba(61,255,122,.14); }
+.seedbox{ display:flex; align-items:center; gap:6px; }
+.seedin{
+  width:112px; font:inherit; font-size:12px; color:#c7f2d6; letter-spacing:.03em;
+  background:rgba(0,0,0,.35); border:1px solid rgba(61,255,122,.28); border-radius:6px;
+  padding:4px 8px; outline:none;
+}
+.seedin::placeholder{ color:#4e6a59; }
+.seedin:focus{ border-color:rgba(61,255,122,.62); box-shadow:0 0 0 2px rgba(61,255,122,.12); }
+
+/* 战绩条：胜利正反馈 / 连胜 / 纪录 / 每日挑战 */
+.scorebar{
+  display:flex; align-items:center; gap:6px 14px; flex-wrap:wrap;
+  padding:6px 12px; border-radius:8px;
+  background:linear-gradient(180deg,#0a1c11 0%,#050e08 100%);
+  border:1px solid rgba(76,255,137,.22);
+  box-shadow:inset 0 0 20px rgba(0,0,0,.55);
+  font-family:'Share Tech Mono','Consolas','Cascadia Mono',monospace;
+  font-size:12px; color:#7fa58d; letter-spacing:.04em;
+  line-height:1.2;
+}
+.sc-main{ display:flex; align-items:baseline; gap:5px; white-space:nowrap; }
+.sc-main b{
+  font-size:20px; line-height:1; color:#d6ffe4; font-weight:700;
+  text-shadow:0 0 10px rgba(76,255,137,.55); font-variant-numeric:tabular-nums;
+}
+.sc-main.hot b{ color:#ffd27a; text-shadow:0 0 12px rgba(255,180,80,.75); }
+.sc-tag{ font:600 10px/1 system-ui,"Microsoft YaHei",sans-serif; letter-spacing:.12em; color:#ffcf8a; margin-left:2px; }
+.sc-tag:empty{ display:none; }
+.sc-sep{ width:1px; height:18px; background:rgba(76,255,137,.2); }
+.sc-mini{ white-space:nowrap; font-size:11.5px; }
+.sc-mini b{ color:#b9e9c9; font-weight:600; margin-left:3px; font-variant-numeric:tabular-nums; }
+.scbtn{ margin-left:auto; }
+.scbtn b{ color:#ffd27a; font-weight:700; }
+.scbtn.on{ border-color:rgba(255,190,90,.55); color:#ffe0ad; background:rgba(255,180,80,.08); }
+#attLine.danger{
+  color:#ffb56e;
+  text-shadow:0 0 8px rgba(255,140,60,.85), 0 0 18px rgba(255,120,40,.4);
+  animation:attpulse .65s ease-in-out infinite;
+}
+@keyframes attpulse{ 0%,100%{ filter:brightness(1); } 50%{ filter:brightness(1.55); } }
+.ov-sub .gain{ color:#ffd27a; font-weight:700; }
+.overlay.record .ov-big{ animation:recpop .5s ease-out 1; }
+@keyframes recpop{ 0%{ transform:scale(.92); } 55%{ transform:scale(1.05); } 100%{ transform:scale(1); } }
+.hint{ font-size:11.5px; color:#5d7a68; line-height:1.55; letter-spacing:.02em; }
+.hint kbd{
+  font:inherit; color:#9cc7ab; background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.09); border-radius:4px; padding:0 4px;
+}
+
+/* 作者署名（页脚固定显示，不可编辑） */
+.author{
+  display:flex; align-items:center; justify-content:center; gap:6px;
+  font:500 11.5px/1.6 system-ui,"Microsoft YaHei",sans-serif;
+  color:#5d7a68; letter-spacing:.06em; white-space:nowrap;
+  -webkit-user-select:none; user-select:none;
+}
+.author b{
+  font-family:'Share Tech Mono','Consolas','Cascadia Mono',monospace;
+  font-weight:700; color:#9dffbf; letter-spacing:.08em; font-size:12px;
+  text-shadow:0 0 8px rgba(76,255,137,.35);
+}
+/* ---------------- 响应式：手机视口专用排版（≤760px 宽，或 ≤520px 高且 ≤1000px 宽的横屏手机） ---------------- */
+@media (max-width: 760px), (max-height: 520px) and (max-width: 1000px){
+  html, body{ height:auto; min-height:100%; -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+  body{
+    overflow-x:hidden; overflow-y:auto;
+    -webkit-overflow-scrolling:touch;
+    overscroll-behavior-y:contain;
+  }
+  #stage{
+    position:static; top:auto; right:auto; bottom:auto; left:auto; inset:auto; display:block;
+    padding:6px 6px 18px;   /* 不支持 env() 的旧内核 */
+    padding:
+      calc(6px + env(safe-area-inset-top))
+      calc(6px + env(safe-area-inset-right))
+      calc(18px + env(safe-area-inset-bottom))
+      calc(6px + env(safe-area-inset-left));
+  }
+  #unit{
+    width:100%; max-width:560px; margin:0 auto;
+    transform:none !important;
+    gap:8px;
+  }
+  .bezel{
+    width:100%;
+    padding:10px 8px 30px;
+    border-radius:18px;
+    box-shadow:
+      0 10px 26px rgba(0,0,0,.62),
+      inset 0 1px 0 rgba(255,255,255,.08),
+      inset 0 -3px 8px rgba(0,0,0,.65),
+      inset 0 0 0 2px rgba(0,0,0,.5);
+  }
+  .bezel::before{ top:5px; right:5px; bottom:5px; left:5px; inset:5px; border-radius:14px; }
+  .brandplate{ left:14px; bottom:9px; font-size:8px; letter-spacing:.22em; }
+  .pwr{
+    right:8px; bottom:0; padding:8px 8px; gap:6px; min-height:30px;
+    font-size:9px;
+  }
+  /* 终端字号随手机宽度自适应：39ch 标题行是宽度瓶颈，(100vw - 44px) / 21 保证刚好不折行 */
+  .screen{
+    width:100%;
+    --row:1.34em;
+    font-size:16px;            /* 旧内核兜底；fit() 会用 JS 按同一公式写入精确字号 */
+    font-size:clamp(13px, calc((100vw - 44px) / 21), 16.5px);
+    padding:10px 8px 12px;
+    border-radius:13px;
+  }
+  .crt{
+    min-width:0;
+    text-shadow:0 0 1px rgba(200,255,225,.85), 0 0 5px rgba(76,255,137,.45);
+  }
+  .hdr .blank{ height:calc(var(--row) * .5); }
+  .body{ min-height:0; }
+  /* 只保留左栏地址（缩为 0.62em），隐藏右栏地址与占位空格，两栏 12 字符直接并排 */
+  .gline > :nth-child(5), .gline > :nth-child(6){ display:none; }
+  .gline > .addr:first-child{ font-size:.62em; flex:0 0 6ch; width:6ch; opacity:.72; }
+  .sp{ flex:0 0 .8ch; }
+  .gap3{ flex:0 0 1.2ch; }
+  .cell{ touch-action:manipulation; -webkit-tap-highlight-color:transparent; }
+  /* 日志区从右侧移到棋盘下方，只露最近约 4 行 */
+  .log{
+    position:static; left:auto; top:auto;
+    width:auto; height:calc(4.2 * var(--row));
+    margin-top:calc(.45 * var(--row));
+    padding-top:calc(.35 * var(--row));
+    border-top:1px dashed rgba(76,255,137,.22);
+  }
+  .overlay{ gap:.55em; padding:0 8px; }
+  .ov-big{ font-size:1.5em; padding:.24em .55em; }
+  .ov-sub{ font-size:12px; line-height:1.55; }
+
+  /* HUD：纵向堆叠，触控目标尽量 ≥40px */
+  .hud{ width:100%; min-width:0; gap:7px; padding:0; }
+  .hud-row, .scorebar, .seedbox{ min-width:0; max-width:100%; }
+  .intpanel{
+    display:grid;
+    grid-template-columns:44px minmax(0,1fr) 44px;
+    grid-template-areas:"tag tag read" "minus blocks plus";
+    align-items:center; gap:6px 8px;
+    padding:8px 10px;
+    font-size:12px;
+  }
+  .int-tag{ grid-area:tag; font-size:13px; white-space:normal; }
+  .int-tag small{ margin-left:6px; }
+  .int-read{ grid-area:read; justify-self:end; font-size:12px; }
+  .int-read b{ font-size:17px; }
+  .int-sub{ margin-left:5px; font-size:11px; }
+  .int-side{ display:none; }
+  #intMinus{ grid-area:minus; }
+  #intPlus{ grid-area:plus; }
+  .intbtn{ width:44px; height:44px; font-size:22px; }
+  #intBlocks{ grid-area:blocks; width:100%; height:44px; padding:0; align-items:stretch; touch-action:none; }
+  .intblk{ flex:1 1 0; width:auto; height:auto; min-width:0; border-radius:4px; }
+  .scorebar{ gap:6px 10px; padding:7px 10px; font-size:12px; }
+  .sc-main b{ font-size:19px; }
+  .sc-sep{ display:none; }
+  .sc-mini{ font-size:11.5px; }
+  .scbtn{
+    flex:1 1 100%; margin-left:0; min-height:40px; padding:6px 10px;
+    font-size:13px; text-align:center;
+  }
+  .hud-row{ gap:6px 10px; }
+  .brand{ font-size:12px; }
+  .brand span{ display:none; }
+  .stats{ flex:1 1 auto; gap:6px 14px; font-size:12.5px; justify-content:flex-end; }
+  .seedbox{ flex:1 1 100%; width:100%; display:flex; gap:6px; align-items:stretch; }
+  .seedin{
+    flex:1 1 0; width:0; min-width:0; height:40px;
+    font-size:16px; padding:6px 8px;
+  }
+  .seedbox .hbtn{ flex:0 0 auto; min-height:40px; padding:0 12px; font-size:13px; }
+  .hint{ display:none; }
+
+  /* 旧内核不支持 flex 容器 gap 时的 margin 兜底（仅 body.nogap 生效） */
+  .nogap .hud{ gap:0; }
+  .nogap .hud > *{ margin-bottom:7px; }
+  .nogap .hud-row > *{ margin-right:10px; margin-bottom:4px; }
+  .nogap .hud-row > .seedbox{ margin-right:0; }
+  .nogap .seedbox > *{ margin-right:6px; }
+  .nogap .seedbox > *:last-child{ margin-right:0; }
+  .nogap .scorebar > *{ margin-right:10px; margin-bottom:4px; }
+  .nogap .scorebar > .scbtn{ margin-right:0; }
+  .nogap .intblk + .intblk{ margin-left:3px; }
+  .nogap .pwr > span + span{ margin-left:5px; }
+  .nogap .overlay > * + *{ margin-top:8px; }
+  .nogap #intBlocks{ gap:0; }
+}
+</style>
+</head>
+<body>
+<noscript><div class="compat-tip">当前预览没有运行 JavaScript（常见于微信里直接打开本地 .html 文件，或旧内核的文件预览）。请点右上角 ··· 选择“在浏览器打开”，或把页面部署成网页链接后再打开。</div></noscript>
+<div id="fatalTip" class="compat-tip" hidden></div>
+<div id="stage">
+  <div id="unit">
+    <div class="bezel">
+      <div class="brandplate">AETHER INDUSTRIES</div>
+      <div class="screen" id="screen">
+        <div class="crt" id="crt">
+          <div class="hdr">
+            <div id="hdrTitle"></div>
+            <div id="hdrSub"></div>
+            <div class="blank"></div>
+            <div id="attLine"></div>
+            <div class="blank"></div>
+          </div>
+          <div class="body">
+            <div class="grid" id="grid"></div>
+            <div class="log" id="log"></div>
+          </div>
+          <div class="overlay" id="overlay">
+            <div class="ov-big" id="ovBig"></div>
+            <div class="ov-sub" id="ovSub"></div>
+          </div>
+        </div>
+        <div class="scan"></div>
+        <div class="glass"></div>
+      </div>
+      <button id="powerBtn" class="pwr" type="button" title="电源：关机 / 重新接入一台终端" aria-label="电源">
+        <span class="pwr-led"></span><span>POWER</span>
+      </button>
+    </div>
+    <div class="hud">
+      <div class="intpanel" id="intPanel" role="group" aria-label="智力调节：智力越高候选词越多、题目越难（与原版相反）">
+        <span class="int-tag">&gt;INT<small>智力 · 越高越难</small></span>
+        <button id="intMinus" class="intbtn" type="button" aria-label="降低智力" title="降低智力（候选词更少、更容易）">−</button>
+        <div class="intblocks" id="intBlocks" role="slider" aria-valuemin="1" aria-valuemax="10" aria-valuenow="4" aria-label="智力 1 到 10：越高候选词越多、题目越难" tabindex="0"></div>
+        <button id="intPlus" class="intbtn" type="button" aria-label="提高智力" title="提高智力（候选词更多、更更难）">+</button>
+        <span class="int-read">INT<b id="intVal">04</b><span class="int-sub" id="intSub">· 11 词 · 标准</span></span>
+        <span class="int-side">点方块或 −/+ 立即重开第 1 台</span>
+      </div>
+      <div class="scorebar" id="scoreBar" aria-label="战绩">
+        <div class="sc-main" id="streakBox"><span>连胜</span><b id="statStreak">0</b><span class="sc-tag" id="streakTag"></span></div>
+        <div class="sc-main"><span>得分</span><b id="statScore">0</b></div>
+        <span class="sc-sep"></span>
+        <div class="sc-mini">最高连胜<b id="bestStreak">0</b></div>
+        <div class="sc-mini">最高分<b id="bestScore">0</b></div>
+        <div class="sc-mini">最远<b id="bestRound">1</b> 台</div>
+        <div class="sc-mini">已破解<b id="statWon">0</b> · 已锁定<b id="statLost">0</b></div>
+        <button id="btnDaily" class="hbtn scbtn" type="button" title="每日挑战：以今天日期为种子，当天题序固定（配合当前 INT）">每日挑战 · 今日最佳 <b id="dailyBest">0</b> 台</button>
+      </div>
+      <div class="hud-row">
+        <div class="brand">AETHER-SYS<span>终端破解</span></div>
+        <div class="stats">
+          <span>第<b id="statRound">1</b>台</span>
+          <span>难度<b id="statTier">新手</b></span>
+        </div>
+        <div class="seedbox">
+          <input id="seedInput" class="seedin" type="text" maxlength="64" placeholder="种子（如 123563）" aria-label="题序种子" autocomplete="off" spellcheck="false">
+          <button id="seedApply" class="hbtn" type="button">载入</button>
+          <button id="btnSound" class="hbtn" type="button" aria-pressed="true">音效：开</button>
+        </div>
+      </div>
+      <div class="hint">鼠标移到单词上点击即猜密码 · 反馈 <b>x/y correct</b> 只数“位置和字母都相同”的位数（字母在答案里但位置不对不算，所以 0/5 不代表答案不含该字母）· 方向键 / <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动光标 · <kbd>Enter</kbd> 确认 · 成对括号 ( ) [ ] { } &lt; &gt; 中间没有完整单词时，点击可消除干扰词或恢复尝试次数 · 右下角 <kbd>POWER</kbd> 关机 / 换一台新终端 · 右下输入框填种子（如 <kbd>123563</kbd>，或地址栏 <kbd>?seed=123563</kbd>）复现同一系列题目 · <kbd>INT</kbd> 条：点方块或 <kbd>−</kbd><kbd>+</kbd> 调智力（越高越难，立即重开第 1 台）· 破解得分 = 100 + 剩余尝试 ×50 + 括号奖励 25/次；锁定会清零连胜，最高纪录存在本机 · 「每日挑战」以当天日期为种子</div>
+      <div class="author" id="authorCredit" data-author="WangZhenlin">作者：<b>WangZhenlin</b></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ============================================================
+     作者署名（固定不可改）：硬编码常量，不读 URL / localStorage / 输入，也不提供任何编辑入口
+     ============================================================ */
+  const AUTHOR = 'WangZhenlin';
+
+  // 旧内核 / 受限环境兜底：脚本一启动出错就把错误显示出来并给出打开建议，而不是静默白屏
+  window.addEventListener('error', function(e){
+    try{
+      const tip = document.getElementById('fatalTip');
+      if (!tip) return;
+      tip.hidden = false;
+      tip.textContent = '页面脚本出错：' + ((e && e.message) || '未知错误') + ' — 若在微信里直接打开本地文件，请点右上角 ··· → 在浏览器打开，或改用网页链接打开。';
+    }catch(err){}
+  });
+
+  /* ============================================================
+     常量与数据
+     ============================================================ */
+  const COLS = 2, ROWS = 17, WIDTH = 12;
+  const SLOTS = COLS * ROWS;          // 34 行 × 12 字符（两栏内存转储）
+  const CELLS = SLOTS * WIDTH;        // 408 个字符格
+  const MAX_ATTEMPTS = 4;
+  const LOCK_SECONDS = 10;            // 耗尽尝试后锁定 10 秒
+  const LOG_MAX = 7;                  // 右侧日志区可见行数（下方还有 1 行 ">" 提示符）
+  const OPENERS = '([{<', CLOSERS = ')]}>';
+  const JUNK = "!@#$%^&*-_+=?|;:,.\\/'\"()[]{}<>";
+
+  // 智力（1..10）：反过来用原版词数表——智力越高，候选词越多、题目越难
+  // （经典规则词数表为 INT 1..10 → 20,18,17,15,14,12,11,9,8,6，智力越高越简单；这里取倒序）
+  const INT_MIN = 1, INT_MAX = 10, DEFAULT_INT = 4;
+  const INT_COUNTS = [6, 8, 9, 11, 12, 14, 15, 17, 18, 20];
+  // 各智力档“安全首猜占比”的最低要求（智力越高要求逐步放宽 ＝ 越难；最优 4 步内必锁定答案始终硬性保留；
+  // 9–10 档只保“4 步内最优可解”，不再要求安全首猜占比）
+  const INT_MIN_SAFE = [0.60, 0.60, 0.60, 0.60, 0.50, 0.40, 0.25, 0.15, 0, 0];
+
+  // 终端档次只决定词长；候选词数由“智力”调节（INT_COUNTS）
+  const TIERS = [
+    { id:'novice',   zh:'新手', en:'NOVICE',   minL:4,  maxL:5  },
+    { id:'advanced', zh:'高级', en:'ADVANCED', minL:6,  maxL:8  },
+    { id:'expert',   zh:'专家', en:'EXPERT',   minL:9,  maxL:10 },
+    { id:'master',   zh:'大师', en:'MASTER',   minL:11, maxL:12 }
+  ];
+
+  const WORD_BANK = {"4":"ABLE ACTS ADDS AGED AGES ALLY ALSO AMMO ANDY AREA ARMS ARMY ARTS ASKS ATOP AWAY BACK BALL BAND BARE BASE BEAM BEAR BEAT BEDS BEEN BEGS BELT BEST BIDS BILL BITS BLAH BLOW BLUE BODY BOMB BONE BORE BORN BOSS BOTH BOYS BUMP BUNK BURN BUST BUSY CAGE CAIN CALL CAME CAMP CAPE CARE CASE CASH CAST CAVE CELL CHIP CITY CLAN CLAW CLUB CODE COLD COLT COMA COME COOL COPY CORE CORK CORN COST CRAP CULT CURE DAIS DAMN DANK DARK DAWN DAYS DEAD DEAL DEAN DECK DEED DEEM DEEP DENS DENY DESK DIED DIES DOES DOGS DOME DONE DOOM DOOR DOUR DOWN DRAG DRAW DRUG DUCK DUCT DUEL DUST DUTY EACH EARL EARN EAST EASY EDGE EGOS ELSE ENDS ERIC ERIK EVEN EVER EVIL EXIT EYES FACE FACT FAIL FALL FANG FARM FAST FEAR FEAT FEED FEEL FEET FELL FELT FEND FILE FIND FIRE FIVE FLAG FLAK FLAT FLED FLEE FOES FOLD FOND FOOD FOOT FORK FORM FOUL FOUR FRAG FREE FROM FUEL FULL FURS FURY FUSE GAIN GAME GANG GARL GATE GAVE GEAR GETS GIFT GIVE GLOW GOAL GODS GOES GOLD GOLF GONE GOOD GRAB GRAY GREW GREY GROW GUNS GURU GUTS HAIR HALF HALL HAND HANG HARD HARM HATE HAVE HAZY HEAD HEAR HEAT HELD HELP HERE HERO HIDE HIGH HIRE HITS HOLD HOLE HOLY HOME HOOK HOPE HOST HOUR HUGE HUNT HURT HUTS IDEA INFO INTO IRON ITEM JOBS JOIN JUKE JUMP JUNK JUST KEEP KEPT KEYS KHAN KICK KILL KIND KITS KNEW KNOW LABS LACK LAKE LAMP LAND LAST LATE LAWS LAYS LEAD LEFT LESS LETS LIES LIFE LIFT LIKE LINE LINK LISA LIVE LOAN LOCK LONE LONG LOOK LOOT LOSE LOSS LOST LOTS LOUD LOVE LUCK LUSH MACE MADE MAIN MAKE MALE MANY MASK MASS MATE MAUL MAZE MEAL MEAN MEAT MEET MENU MIND MISC MISS MOOD MOON MORE MOST MOVE MUCH MUST NAIL NAME NEAR NEED NEON NEWS NEXT NICE NINE NONE NOTE ODDS OILY ONCE ONES ONLY ONTO OPEN OPTS OVER OWED OWNS PACE PACK PAID PAIN PALE PANS PART PASS PAST PATH PAUL PAYS PENS PETS PICK PILE PITS PLAN PLAY PLOT PLUS POLE POOL POOR POST POTS POUR PRAY PROD PROP PURE PUSH PUTS RACE RAGS RAID RAIN RANK RARE RATE RATS READ REAL REAR RELY REST RING RISE ROAD ROAM ROCK ROLE ROLL ROOF ROOM ROPE ROSE RUDE RUDY RUIN RULE RUNS RUSH SAFE SAID SALT SAME SAND SASH SAVE SAYS SEAT SEED SEEK SEEM SEEN SEES SELF SELL SEND SENT SETS SEWN SHED SHIP SHOP SHOT SHOW SHUT SICK SIDE SIGN SINK SITS SIZE SKIN SLAP SLID SLIM SLIP SLOW SLUG SLUM SNOT SOAP SOIL SOLD SOME SONG SOON SORT SOUL SPIN SPOT STAR STAY STEP STIR STOP STUN SUCH SUNG SUNK SURE SWAP TAKE TALE TALK TALL TANK TARP TASK TEAM TEAR TECH TELL TEND TENT TERM TEST THAN THAT THEM THEN THEY THIN THIS THUG THUS TIDY TIES TILE TIME TINY TIRE TOLD TOLL TOOK TOOL TORE TOWN TRAP TRAY TREE TREK TRIP TRUE TURN TYPE UNIT UPON USED USES VAST VATS VERY VOTE WAIT WAKE WALK WALL WANE WANT WARD WARM WARN WARS WARY WAVE WAYS WEAK WEAR WEEK WELL WENT WERE WEST WHAT WHEN WHOM WIFE WILD WILL WIND WINS WIPE WIRE WISE WISH WISP WITH WOMP WOOD WORD WORK WORN YARD YEAH YEAR YELL YOUR ZONE","5":"ABOUT ABOVE ACTOR ADAPT ADDED ADEPT ADOBE AFTER AGAIN AGENT AGILE AGREE AHEAD ALARM ALERT ALIEN ALIKE ALIVE ALLEY ALLOW ALONE ALONG ALTER AMONG ANGRY ANGUS ANKLE APART APPLY APTLY AREAS ARENA ARMED ARMOR AROSE ASIDE ASKED AVOID AWAIT AWARE AWAYS BADLY BANDS BASED BASES BASIC BASIN BATON BEAST BEATS BEGAN BEGIN BEING BELOW BESET BETTY BLACK BLADE BLAST BLEND BLOCK BLOOD BLOWN BOARD BOMBS BONDS BONES BONUS BOOKS BOOST BOOTH BOOTS BOOTY BOOZE BORED BRAIN BRASS BREAK BRICK BRIEF BRING BRINK BROKE BROOM BRUNT BRUTE BUILD BUILT BULLY BUNCH BUTCH CACHE CAGES CALLS CANDY CARDS CARED CARES CARGO CARRY CASES CASTE CATCH CAUSE CAVES CELLS CHAIR CHAOS CHEAP CHEAT CHECK CHEST CHILD CHOSE CIVIL CLAIM CLANS CLASS CLAWS CLEAN CLEAR CLIMB CLIPS CLOCK CLOSE CLOTH CLOUD CLUBS CLUES CLUMP COATS COBRA CODES COLOR COMES COULD COVER CRAFT CRANE CRASH CRASS CRAZY CREED CRIED CRIME CROSS CRUDE CRUEL DAILY DAISY DARED DAREN DAZED DEATH DECAY DEEDS DEEMS DEITY DELAY DEMON DIARY DIRTY DISKS DOING DOORS DOZEN DRANK DRAWN DREAM DREGS DRESS DRIED DRINK DUNES DYING EAGER EAGLE EARLY EARTH ELDER ELITE EMPTY ENACT ENDED ENEMY ENTER ENTRY EQUAL ERUPT ETHAN EVENT EVERY EXCEL EXIST EXTRA FACES FAILS FAITH FALLS FALSE FARGO FARMS FAULT FAUST FAVOR FENCE FERAL FETCH FIBER FIELD FIFTH FIGHT FINAL FINDS FIRST FISTS FIXES FLAME FLARE FLASH FLASK FLESH FLOCK FLOOR FLUID FOODS FORCE FORTH FOUND FOYER FRAME FRANK FREED FREES FRIED FRIES FRONT FRUIT FURRY GAINS GAMES GANGS GATES GAUNT GEEKS GHOST GIANT GIVEN GIVES GLASS GLEAM GLOBE GLORY GLOVE GOALS GOING GOODS GOONS GRADE GRASP GRASS GRAVE GREAT GREED GREEN GRIEF GROUP GROWN GROWS GUARD GUESS GUIDE GUIDO GURPS HALLS HANDS HANDY HAPPY HAREM HARSH HATCH HATES HAVEN HEADS HEALS HEARD HEARS HEART HEAVY HELPS HENCE HERBS HIDES HILLS HINTS HIRED HOLDS HOLES HOMES HONOR HOPED HOPES HORDE HOURS HOUSE HOWLS HUMAN HUMOR HYDES IDEAL IDEAS IMAGE INNER ITALY ITEMS JACOB JAMES JERRY JOINS JOKES JOLLY JONES KEEPS KHANS KICKS KILLS KINDA KINDS KNIFE KNOCK KNOWN KNOWS LANCE LANDS LARGE LASER LATER LAWNS LEADS LEARN LEAST LEAVE LEVEL LIGHT LIKES LIMIT LINED LINES LISTS LIVED LIVES LOADS LOCAL LOCKS LODGE LOGIC LOOKS LOOMS LOONY LOOSE LORDS LOSES LOVED LOVER LOVES LOWER LOYAL LUCKY LYING MACHO MAGIC MAJOR MAKES MALES MARCH MARKS MASKS MAYBE MAZES MEANS MEANT MEATS MEETS METAL METER MICRO MIDST MIGHT MILES MINDS MINES MINOR MODEL MONEY MONTH MOUTH MOVED MUSIC NAILS NAMED NAMES NASTY NEARS NEEDS NERVE NESTS NEVER NEWLY NIGHT NOISE NORTH NOTED NOTES NUKES OASIS OCCUR OFFER OFTEN OMEGA OPENS ORBIT ORDER OTHER OUTER OWNED OWNER PACKS PAGES PAINT PANEL PAPER PARTS PARTY PATHS PEACE PERIL PICKS PIECE PILED PIPES PLACE PLANS PLANT PLATE PLAYS PLOTS PLUSH POINT POSED POSTS POUCH POWER PRICE PRODS PRONE PROOF PROUD PROVE PULLS PUNKS QUEST QUICK QUIET QUITE RACES RADIO RAGED RAIDS RAISE RANGE RANKS RATES RAZED RAZOR REACH READY REFER RELAY RELIC REPEL RESTS REVEL RIGHT RIGID RIVAL RIVER ROBES ROBOT ROCKS ROCKY ROLLS ROMAN ROOMS ROUGH ROUND RUINS RULED RULER RULES RUMOR SADLY SAFER SAMBA SANDS SAVED SAVES SCALE SCANT SCARF SCENE SCENT SCOPE SCOTT SCOUR SCOUT SCRAP SEALS SEEDS SEEDY SEEMS SEIZE SELLS SENDS SENSE SERVE SETUP SEVEN SEVER SEWER SHADY SHAPE SHAVE SHEER SHINY SHOCK SHOPS SHORT SHOTS SHOWN SHOWS SHRUG SIDES SIEGE SIGHT SIGNS SILKS SINCE SIXTY SIZES SKIES SKILL SKINS SKULL SLATE SLAVE SLEEP SLIDE SLING SLIPS SLITS SMALL SMILE SMOKE SNAKE SNARE SNEAK SNIFF SNUCK SOLAR SONIC SORTS SOUND SOUTH SPANS SPARE SPARK SPEAK SPEAR SPEED SPEND SPENT SPIED SPIES SPIKE SPILL SPLIT SPOKE SPOON SPRAY SPREE SQUAD STAFF STAKE STAND STARK STARS START STASH STATE STAYS STEAD STEAL STEEL STEPS STERN STEVE STILL STOCK STOLE STONE STOOL STOPS STORE STORM STORY STOUT STRAY STUCK STUDY STUFF STYLE SUITS SUPER SURGE SWAMP SWEAR SWEPT SWISS SWORD SWORE TABLE TAINT TAKEN TAKES TALKS TANDY TANKS TASKS TAUNT TEAMS TEETH TELLS TERMS TESTS TEXAS TEXTS THANK THEIR THERE THESE THICK THIEF THING THINK THIRD THOSE THREE THREW THROW THUGS TIGHT TILES TIMER TIMES TIRED TIRES TODAY TOMES TORCH TOUGH TOWEL TOWER TOWNS TOXIC TRACE TRACK TRACT TRADE TRAIL TRAIN TRAPS TRASH TREES TRIAL TRIBE TRICK TRIED TRIES TRIPS TRITE TROOP TRULY TRUST TRUTH TURNS TWANG TWIGS TWIST TYPED TYPES UNDER UNITE UNITS UNITY UNTIL UPSET USING USUAL VALUE VENOM VENTS VIEWS VIPER VIRAL VIRUS VITAL VOICE WAGON WAITS WAKES WALKS WALLS WANTS WARES WARNS WASTE WATCH WATER WAVES WEARS WEEKS WEIRD WHEEL WHERE WHICH WHILE WHITE WHOLE WHOSE WIELD WINDS WIPED WIRES WISER WITCH WOMAN WOMEN WOODS WORDS WORKS WORLD WORRY WORSE WORTH WOULD WRATH WRIST WRITE WRONG WROTE YEARS YIELD YOUNG","6":"ABOUND ABSENT ACCEPT ACCESS ACROSS ACTING ACTUAL ADMIRE ADVICE AFFORD AFRAID AFRESH AGREED AGREES ALARMS ALBEIT ALLIES ALLOWS ALMOST ALWAYS AMBUSH AMOUNT ANGELS ANIMAL ANSWER ANYONE ANYWAY APPEAR ARGUED ARMIES ARMORY AROUND ARRIVE ARROWS ATOMIC ATRIUM ATTACK ATTAIN ATTEND AWHILE BACKED BARBED BARELY BARLEY BARNEY BARTER BASSET BATTLE BEATEN BECAME BECOME BEETLE BEFELL BEFORE BEGINS BEHIND BELIEF BELIES BELONG BETTER BEYOND BIGGER BITTEN BLADES BLAMED BLASTS BLOCKS BLOODY BODIES BOOTED BOOTHS BORDER BORROW BOTHER BOTTLE BOTTOM BOUGHT BOWELS BREAKS BREWER BRICKS BRIDGE BRINGS BROKEN BRUTAL BULLET BUNDLE BUNKER BURIED BURNED BURROW BUTTON CABBOT CABLES CALLED CANNOT CARING CARPET CARVED CASINO CATTLE CAUGHT CAUSED CAUSES CAVERN CELLAR CENTER CHAIRS CHANCE CHANGE CHARGE CHASED CHOICE CHOOSE CHOSEN CHURCH CINDER CIRCLE CIRCUS CITIES CLEVER CLOSED CLOSER CLOSES CLOSET COARSE COATED COCOON COLORS COMBAT COMING COMMIT COMMON COOLLY COPIES CORNER COUPLE COURSE COVERS COYOTE CRATER CRATES CRAVEN CRAZED CREATE CRIMES CRISIS CROWDS CURFEW CUSTOM DAGGER DAMAGE DANGER DAPPER DARING DEADLY DEALER DEATHS DEBATE DECIDE DECKER DEEPER DEFEAT DEFEND DELVED DEMEAN DENIES DEPART DEPEND DESERT DESIGN DETAIL DETECT DEVICE DEVOID DEVOTE DEVOUT DHARMA DIFFER DIPPED DIRECT DIVINE DOMAIN DONNED DOZENS DRAWER DREAMS DRENCH DRIVEN DRIVER DRIVES DRONES DUBBED DURING DUTIES EARNED EASIER EASILY EFFECT EITHER ELDERS EMPIRE ENDING ENDURE ENERGY ENGAGE ENLIST ENOUGH ENRAGE ENSUED ENSURE ENTERS ENTIRE ERASED ERUPTS ESCAPE ESCORT EVENTS EXCEPT EXILED EXISTS EXODUS EXOTIC EXPECT EXPOSE FACIAL FACING FAILED FAIRLY FALCON FALLEN FAMILY FAMOUS FATHER FAULTY FEARED FELLOW FENDED FIELDS FIERCE FIGHTS FIGURE FILLED FILTHY FINELY FIRING FIRMLY FLOORS FLUENT FOLDED FOLLOW FONDLY FORCED FORCES FORGES FORGET FORGOT FORMAL FORMED FORMER FOUGHT FOURTH FRAMES FRIDAY FRIEND FRUITS FUTURE GAINED GARDEN GATHER GEIGER GENTLY GIVING GLADLY GLANCE GOLDEN GOVERN GRATES GREETS GROUND GROUPS GROWTH GRUNGY GRUNTS GUARDS GUIDES HACKER HAMMER HANDED HANDLE HAPPEN HARDER HARDLY HARRIS HATRED HAULED HAVING HEALED HEARTS HEATED HEEDED HELMET HELPED HERALD HIDDEN HIGHER HIGHLY HONEST HORROR HOUSES HUMANS HUNGRY HUNTED IDEALS IGUANA IMMUNE INDEED INDIAN INFORM INSANE INSECT INSIDE INSULT INTACT INTENT IRVINE ISSUED ITSELF JACKAL JACKET JAMMED JUDGED JUNGLE JUSTIN KARATE KATANA KEYPAD KIDNAP KILLED KINDLY KISSED KNIGHT KNIVES KNOCKS LADDER LASTED LATELY LATEST LAUNCH LAYERS LEADER LEAKED LEARNS LEAVES LEGEND LEGION LENGTH LETTER LEVELS LIFTED LIGHTS LIKELY LIMPED LIQUID LISTED LISTEN LITTLE LIVING LOCALS LOCKED LONGER LOOKED LOOTED LOSING LOVELY LOWEST LUXURY MAINLY MAKERS MAKING MANAGE MANNED MARBLE MARKED MARKET MASTER MATTER MEAGER MELTED MEMBER MEMORY MENIAL MENTAL MIDDLE MIGHTY MINDED MINUTE MIRROR MISERS MODELS MODERN MODULE MOMENT MONGOL MONTHS MORALS MORBID MOSTLY MOTHER MOTION MOVIES MOVING MUGGED MURDER MUSCLE MUSEUM MUTANT MUTATE MUTTER MUTUAL NAILED NARROW NATHAN NATION NATURE NEARBY NEEDED NEURAL NEVADA NIGHTS NOBODY NOISES NOMADS NORMAL NOTICE NUMBED NUMBER OFFERS OFFICE OPENED OPENLY OPPOSE ORDERS ORNATE OTHERS OUSTED OUTFIT OWNERS OXYGEN PALACE PANELS PASSED PASSES PATROL PAYING PEOPLE PERIAN PERIOD PERISH PERSON PICKED PIECES PILLOW PISTOL PLACED PLACES PLANTS PLAQUE PLAYED PLAYER PLEADS PLEASE PLENTY POCKET POINTS POISED POISON POLICE POSTED POTION POWDER POWERS PRAISE PRAYER PREACH PREFER PRETTY PRICED PRIEST PRISON PROFIT PROPER PROVED PROVEN PRYING PSYCHE PSYCHO PUBLIC PULLED PYTHON QUESTS QUIRKS RACOON RACREE RADIOS RADIUS RAIDED RAIDER RAINED RAISED RANDOM RANGED RANGER RANGES RANSOM RARELY RATHER RATION RAVING REALLY REASON RECENT RECORD REFUSE REMAIN REMIND REMOTE REOPEN REPAIR REPORT RESCUE RESIDE RESULT RETURN REVEAL REVOLT REWARD RICHES RIFLES RIGGED RIPPED RIPPER RITUAL ROBOTS ROCKED ROCKET ROMARA ROUNDS ROUTES ROVING RUBBLE RUGRAT RUINED RULERS RULING RUMORS RUSTED SACRED SAFELY SAFETY SALTON SAVAGE SAYING SCARCE SCARED SCHOOL SCORCH SCREAM SCREEN SCRIBE SCYTHE SEALED SEARCH SECOND SECRET SEEING SEEMED SEIZED SELECT SENSED SERIES SERMON SERVES SETTLE SEWAGE SEWERS SHACKS SHADOW SHEETS SHELLS SHIELD SHINER SHOOTS SHOULD SHOUTS SHOVEL SHOWED SHOWER SHRINE SHRUBS SHRUGS SIGHTS SILVER SIMPLE SIMPLY SINGLE SIRENS SKILLS SKULLS SLAVES SLEDGE SLEEPS SLIDES SLIGHT SLOWLY SMOOTH SNACKS SNAKES SNEAKS SONICS SOUGHT SOUNDS SOURCE SPACED SPARED SPARSE SPEAKS SPEARS SPEECH SPENDS SPIKES SPIRAL SPIRES SPIRIT SPOILS SPOKES SPRAWL SPREAD SPRING SPRUNG SPYING SQUARE SQUEAL STABLE STAGES STAIRS STANDS STARTS STATED STATIC STATUE STATUS STAYED STEALS STOLEN STONES STORES STRAWS STREAM STREET STRIPS STRONG STRUCK STUFFS STUPID SUBTLE SUCKER SUDDEN SULLEN SUMMON SUPPLY SWINGS SWITCH SWIVEL SWORDS SYMBOL SYSTEM TABLES TAKING TARGET TASTES TAUGHT TAUNTS TAURUS TAVERN TEDIUM TEEVEE TEMPLE TESTED THANKS THEIRS THINGS THINKS THIRTY THOMAS THOUGH THRASH THREAT THRONE THROWN THROWS THWART TIMERS TISSUE TOILET TONGUE TOSSED TOWERS TRACES TRACKS TRADED TRADER TRANCE TRAVEL TRIBES TRICKS TROOPS TROPHY TRYING TUNNEL TURNED TWENTY TWISTS UNABLE UNDULY UNEASY UNLESS UNLIKE UPHOLD UPROAR UTMOST UTOPIA VALLEY VECTOR VICTIM VIPERS VISAGE VISION VISITS VOICES WACKOS WAGONS WALKED WALLET WANDER WANTED WARNED WASHES WASTED WASTES WEAKEN WEAKER WEALTH WEAPON WICKED WILDLY WINTER WISHES WITHIN WIZARD WONDER WOODEN WORKED WORTHY WRITER YELLOW YIELDS","7":"ABILITY ACHIEVE ACQUIRE ACTIONS ACTRESS ADOPTED ADORNED ADVISES AFFRONT AGAINST AIRLOCK ALCOHOL ALLOWED ALREADY AMALGAM AMONGST AMOUNTS ANCIENT ANDROID ANGELIC ANGERED ANGUISH ANIMALS ANNOYED ANOTHER ANSWERS ANYTIME APPEARS ARMORED ARRIVAL ARRIVED ASHAMED ASSIGNS ASSUMED ATTACKS ATTEMPT ATTENDS AVERAGE AWESOME BANDITS BANNING BANSHEE BARRAGE BARRENS BARRIER BASTARD BASTION BATTLES BEATING BECAUSE BECOMES BEDROOM BEEPING BELIEFS BELIEVE BELONGS BENCHES BENEATH BENEFIT BESIDES BETWEEN BIGGEST BIGOTRY BIZARRE BLANKET BLASTED BLAZING BLESSED BLOWING BORROWS BOTTLES BRACERS BRIEFLY BROTHER BROUGHT BUILDER BUNDLED BURNING BURROWS CABINET CALIBER CALLING CAMPING CANCERS CANTEEN CANTINA CAPABLE CAPITOL CAPTAIN CAPTORS CAPTURE CARAVAN CAREFUL CARRIED CARRIER CARRIES CAUSING CAVERNS CEILING CENTRAL CERAMIC CERTAIN CHAINED CHAMBER CHANGED CHOOSES CIRCUIT CISTERN CITADEL CLAWING CLEANSE CLEARED CLEAVER CLIMATE CLOSELY CLOSEST CLOSING CLOTHES COCHISE COHORTS COLLECT COMMAND COMMITS COMPANY COMPASS COMPLEX CONCERN CONDUCT CONFESS CONFIRM CONQUER CONSIST CONSUME CONTACT CONTAIN CONTENT CONTEST CONTROL COOKERY COPYING CORNERS CORRALS COSTING COUNCIL COUNTER COUNTRY COUSINS COVERED COWARDS CRAFTED CRAZIES CREATED CREDITS CRIMSON CRIPPLE CROSSED CROWBAR CROWDED CRUCIAL CRUSADE CRUSHED CURIOUS CURRENT CUTTERS CUTTING CYBORGS DAGGERS DAMAGED DANCERS DANCING DANGERS DEALING DEATHLY DECADES DECIDED DECLARE DECLINE DECORUM DECREES DECRIED DECRIES DEFEATS DEFENSE DEMANDS DENYING DEPARTS DESERTS DESIRED DESIRES DESPAIR DESPITE DESTROY DETAILS DEVELOP DEVICES DEVIOUS DEVOLVE DISABLE DISBAND DISCUSS DIVIDED DOLLARS DOORWAY DRAGONS DRAINED DRESSED DRESSES DRIVING DROPPED DUNGEON DURABLE DUSTERS DWELLER DWINDLE EASIEST EFFECTS EFFORTS ELDERLY ELECTED ELEGANT ELEMENT EMBRACE EMERGED EMOTION EMPEROR ENABLES ENCASED ENCLAVE ENDINGS ENEMIES ENFORCE ENGLISH ENHANCE ENSLAVE ENSUING ERECTED ERRANDS ESCAPED ESCAPES ESCORTS ESSENCE EXACTLY EXCLAIM EXPANSE EXPECTS EXPLAIN EXPOSED EXPRESS EXTRACT EXTREME FACTION FAILURE FALLING FANATIC FARMING FARTHER FAVORED FEARING FEELING FENCING FERTILE FESTERS FIGHTER FILTERS FINALLY FINDING FIREARM FISHING FITTING FIZZLES FLOWERS FLOWING FOCUSED FOLLOWS FORBADE FOREVER FORTIFY FOUNDED FREEDOM FREIGHT FRIENDS FURTHER GABBING GAINING GANGERS GARBAGE GATEWAY GENERAL GENGHIS GENUINE GETTING GHENGIS GHOSTLY GODLIKE GOGGLES GRADUAL GRANITE GRANTED GREATLY GREENED GREETED GRENADE GROCERY GROOMED GROUPED GROWING GUARDED GUMMING GUNFIRE HALBERD HALLWAY HAMMERS HANDGUN HANDLES HANGING HANGOUT HAPPENS HARMFUL HARNESS HATCHET HAZARDS HEADING HEADSET HEALING HEALTHY HEARING HEARTED HEAVENS HEAVILY HEIGHTS HELPFUL HELPING HERSELF HIDEOUT HIMSELF HISSING HISTORY HOLDING HOLSTER HORIZON HOSTILE HOUSING HOWEVER HOWLING HUNDRED HUNTERS HUNTING HURTING HUSBAND ILLNESS IMAGINE IMPLIES IMPROVE INCLUDE INGROWN INHUMAN INITIAL INQUIRE INSISTS INSTANT INSTEAD INSTORE INSULTS INTENSE INVADED INVOLVE ITCHING JACKALS JESSICA JOINING JOURNAL JOURNEY JUNGLES JUSTICE JUTTING KEDRICK KEEPING KIDNAPS KILLING KINDRED KITCHEN KNIGHTS KNOWING LABELED LANDING LANTERN LARGEST LAUGHED LAUNDRY LAWLESS LEADERS LEADING LEARNED LEATHER LEAVING LECTURE LEGENDS LEGIONS LENDING LEPROSY LETTING LIBERAL LIBRARY LIGHTER LIMITED LOCALES LOCATED LOCKING LOOKING LOOTING LOWDOWN LOYALTY LURKING MACHETE MACHINE MALTASE MANAGED MANAGES MANHOOD MANKIND MASSIVE MASTERS MASTERY MATCHES MATTERS MAXIMUM MEANING MEETING MELISSA MELTING MEMBERS MENTION MESSAGE MESSIAH METHODS MICHAEL MILLING MINIGUN MINIMAL MIRRORS MISSING MISSION MIXTURE MOLOTOV MONITOR MONSTER MONTHLY MORNING MOTIVES MOUNTED MUTANTS MUTATED MYSTERY NATURAL NEGLECT NEITHER NERVOUS NOTABLE NOTHING NOTICED NOURISH NOWHERE NUCLEAR NULLMOD NUMBERS OBJECTS OBVIOUS OCTOBER OFFENSE OFFERED OFFICER OFFICES OFFLINE ONESELF OPENING OPTIONS ORBITAL ORDERED ORIGINS ORLEANS OUTCAST OUTCOME OUTLAWS OUTPOST OUTRAGE OUTSIDE OVERALL OVERLAP OVERRUN OVERSEE PACINKO PACKETS PACKING PARENTS PARTIES PASSING PASSION PATCHES PATTERN PENALTY PERFECT PERIODS PERSONA PHYSICS PICTURE PILLAGE PILLOWS PISTOLS PITIFUL PLAGUED PLANNED PLASTIC PLAYERS PLAYING PLEASED PLOTTED PLUMING POISONS POPULAR POURING POWERED PRAISED PRECISE PREPARE PRESENT PRESSED PRIESTS PRIMATE PRISONS PRIVATE PROBLEM PROCEED PROCESS PRODUCE PROJECT PROTECT PROVIDE PROWESS PSIONIC PSYCHIC PUPPETS PURPOSE PUTTING PUZZLES PYRAMID QUALIFY QUALITY QUICKLY RAIDERS RAIDING RAMPAGE RANGERS RANKING RANSACK RATIONS RAVAGES REACHED REACHES REACTOR READILY READING REALIZE REASONS REBUILD RECEIVE RECORDS RECOVER RECRUIT REDUCED REENTER REFUSES REGULAR RELATED RELEASE REMAINS REMORSE REMOVES REQUIRE RESIDES RESPECT RESTING RETIRED RETREAT RETURNS REVENGE REVERED RHOMBUS RITUALS ROAMING ROBBERS ROBERTS RODENTS ROUTING RUMBLES RUNDOWN RUNNING SALVAGE SANCTUM SAVIORS SCALPEL SCONCES SCRAPER SCREENS SCRIBES SEALANT SEALING SEASIDE SECRETS SECTION SEEKING SELLING SENDING SERIOUS SERMONS SERVANT SERVICE SERVING SESSION SETTING SETTLED SEVERAL SHADOWS SHARPER SHELTER SHELVES SHERIFF SHOTGUN SHOWING SHRINES SHUNNED SIGNALS SIMILAR SIPHONS SKEPTIC SKETCHY SKILLED SLAMMED SLAVERS SLAVERY SLIDING SLIPPED SLITHER SLUMBER SMALLER SMARTER SMASHED SMOKING SOCIETY SOLDIER SOMEHOW SOMEONE SOUNDED SPARING SPECIAL SPOTTED STACKED STAINED STAMINA STARTED STATING STATION STATUES STAYING STEALTH STERILE STOPPED STORAGE STORIES STORMED STRANGE STREAKS STREETS STRIPES STUDIES STUNNED SUBJECT SUCCEED SUCCESS SUGGEST SUPPORT SURFACE SURVIVE SYSTEMS TACTICS TAINTED TAKINGS TALENTS TALKING TARGETS TATTOOS TAUNTED TEACHER TEMPLES TENANTS TESTING THEATER THEATRE THICKER THIEVES THIRSTY THOUGHT THROUGH THROWER TONIGHT TOPPLED TORCHES TORTURE TOWARDS TRADERS TRADING TRAINED TRAITOR TREATED TRINITY TROUSER TRUSTED TUNNELS TURRETS TWINKIE TWISTED TYPICAL TYRANNY UNDERGO UNKNOWN UNLUCKY UNUSUAL URANIUM USELESS USUALLY UTENSIL VARIETY VARIOUS VARYING VASSALS VEGGIES VENTURE VERSION VICTIMS VICTORY VILLAGE VILLAIN VIOLATE VIOLENT VIRTUAL VISIBLE VISITED VOLUMES WAITING WALKING WALKWAY WANTING WARFARE WARLIKE WARNING WARPATH WARRING WARRIOR WASTING WATCHED WEALTHY WEAPONS WEARING WELCOME WELFARE WESTERN WHETHER WHISPER WHOEVER WILLING WINDING WINDOWS WINNING WISHING WITHOUT WONDERS WORKING WORRIED WORSHIP WOUNDED WRITING WRITTEN YOUNGER ZEALOTS ZEALOUS","8":"ABNORMAL ABSOLUTE ACCIDENT ACCURACY ACQUIRED ACROBATS ACTIVATE ACTIVELY ACTUALLY ADEQUATE ADJUSTED ADVANCED AGREEING ALLIANCE ALTERING ALTHOUGH AMBITION AMBUSHED ANDROIDS ANIMATED ANNOUNCE ANYTHING ANYWHERE APPARENT APPEARED APPROACH AQUARIUS ARCHIVES ARRESTED ARSENALS ARTIFACT ASCENDED ASSASSIN ASSEMBLE ASSEMBLY ASSIGNED ATTACHED ATTACKED ATTEMPTS AUDIENCE AWAKENED BACKPACK BANDITOS BARBARIC BARGHEST BARRACKS BASEMENT BATHROOM BECOMING BEDROOMS BEHAVIOR BELIEVED BELIEVES BENEFITS BETRAYAL BLINKING BLUDGEON BONEYARD BORROWED BOTHERED BRANCHES BRAWLING BREAKERS BREAKING BREATHED BRIGANDS BROTHERS BRUTALLY BUILDING BUSINESS CACKLING CALIGULA CANISTER CAPACITY CAPTURED CARAVANS CARPETED CARRYING CATWALKS CELLULAR CEMETERY CEREMONY CHAINSAW CHAMBERS CHAMPION CHARISMA CHASTISE CHEMICAL CHILDREN CITADELS CITIZENS CLAIMING CLEANING CLIMBING CLOTHING COCKTAIL COLISEUM COLLAPSE COMMANDS COMPARED COMPLETE COMPOUND COMPUTER CONCERNS CONCRETE CONDUCTS CONFINED CONFLICT CONFRONT CONNECTS CONQUERS CONQUEST CONSISTS CONSTANT CONTAINS CONTENTS CONTESTS CONTINUE CONTRAST CONTROLS CONVERSE CONVINCE CORRIDOR CORRODED COURTESY COWARDLY CRACKING CRAWLING CREATING CREMATED CRIMINAL CROSSBOW CRUCIBLE CURTAINS CUSTOMER DARKNESS DAUGHTER DEBATING DECLARED DECORATE DECREPIT DEFEATED DEFENDED DEFENSES DEFINITE DELIRIUM DELIVERS DEMANDED DESCRIBE DESIGNED DESOLATE DESPISES DESTROYS DESTRUCT DETAILED DETECTOR DEVOURED DIAGRAMS DICTATES DIRECTLY DISBANDS DISCOVER DISGUISE DISLIKES DISPOSAL DISPROVE DISPUTES DISTANCE DISTRUST DIVINITY DIVISION DOCUMENT DOWNHILL DRAMATIC DRENCHED DUNGEONS DWELLERS DYNAMITE EGYPTIAN ELECTRIC ELEMENTS ELEVATOR ELIGIBLE ENABLING ENDEAVOR ENFORCED ENGAGING ENGINEER ENGULFED ENHANCED ENORMOUS ENSLAVED ENTIRELY ENTRANCE EQUIPPED ESCAPING ESCORTED EVERYDAY EVERYONE EVIDENCE EXCITING EXERCISE EXPANDED EXPLAINS EXPLORED EXPLORES EXPOSURE EXTENDED EXTERIOR FACILITY FACTIONS FAITHFUL FAMILIAR FAMILIES FANATICS FAREWELL FARTHEST FATALITY FAVORITE FEATHERS FEBRUARY FEROCITY FEVERISH FIERCELY FIGHTERS FIGHTING FINISHED FIREARMS FLOURISH FOLLOWED FOLLOWER FORAGING FORTRESS FREQUENT FRIENDLY GANGSTER GARRISON GATHERED GENERATE GENETICS GIGANTIC GOVERNOR GRASPING GRATEFUL GREENERY GRIEVOUS GRUELING GUARDIAN GUARDING HALLWAYS HAPPENED HARDWARE HEGEMONY HERETICS HIDEAWAY HIDEOUTS HOLDINGS HOLLOWED HOLOGRAM HORRIBLE HORRIBLY HOSPITAL HUMANITY HUMOROUS HUNDREDS IMAGINED IMMERSED IMPLANTS IMPOSING IMPROVED IMPURITY INFAMOUS INFECTED INFERIOR INFESTED INFORMED INFRARED INITIATE INJECTED INJURIES INSANITY INSERTED INSPIRED INSULOMA INTENDED INTERCOM INTERIOR INTERNAL INTRUDER INVADERS INVENTED INVENTOR INVOLVED JONATHAN JOURNALS JUMPSUIT JUNCTION KNEECAPS KNIGHTLY KNUCKLES LANGUAGE LAUNCHED LAUNCHER LEARNING LEATHERS LEVERAGE LIBERALS LIGHTING LIKEWISE LISTENED LOCATION LOCKPICK LOYALIST LUNATICS MACHINES MAINLAND MAINTAIN MAJORITY MANSIONS MARKINGS MASSACRE MATERIAL MAYVILLE MEASURES MECHANIC MEETINGS MERCHANT MESSAGES METALLIC MIDNIGHT MILITARY MILLIONS MINISHEN MISSILES MISSIONS MISTAKES MODIFIED MOLECULE MONETARY MONITORS MONSTERS MORPHEUS MOUNTAIN MOURNING MOVEMENT MULBERRY MULTIPLE MURDERER MUSCLING MUSCULAR MUSHROOM MUTATION MUTATNTS MYSTICAL NIGHTKIN NORMALLY NORTHERN NOWADAYS NUMBERED OBLIVION OBSESSED OCCUPIED OFFICERS OPENINGS OPPONENT OPPOSITE ORDERING ORDINARY ORIGINAL OUTCASTS OUTRAGED OUTRIGHT OUTSIDER OVERCOME OVERSEER OVERSEES PAINTING PANICKED PARANOIA PARANOID PASSKEYS PATIENTS PEACEFUL PERILOUS PERSISTS PERSONAL PHYSICAL PICTURES PILGRIMS PLANNING PLATFORM PLEASANT PLEASURE PLOTTING PONYTAIL PORTABLE PORTIONS POSITION POSSIBLE POSSIBLY POUNDING POWERFUL PRECIOUS PREDATOR PREPARED PRESENCE PRESERVE PRESSURE PRESUMED PREVIOUS PRIORITY PRISONER PRISTINE PROBABLY PROBLEMS PRODUCED PROGRESS PROJECTS PROMISES PROPERLY PROPERTY PROTECTS PROVIDED PROVIDES PURCHASE PURIFIER PURPOSES QUARTERS QUESTING RACCOONS RANDOMLY RANSACKS REACTION REALIZED RECEIVES RECORDED REFUGEES REFUNDED RELATIVE RELEASED RELIEVED RELIGION REMAINED REMEMBER REMOVING REMUSTER REPAIRED REPELLED REPLACED REPORTED REPTILES REQUIRES RESEARCH RESEMBLE RESERVES RESIDENT RESIDING RESULTED RETRIEVE RETURNED REVEALED REVERTED REVOLTED REWARDED RHYTHMIC RIGHTFUL RUSTLING RUTHLESS SABOTAGE SADISTIC SALVAGED SAMANTHA SATURDAY SAVAGERY SCHEDULE SCHEMING SCORPION SCOUTING SCRUBBED SEARCHED SECRETLY SECTIONS SECURITY SENTENCE SERVANTS SERVITOR SETTLING SHACKLES SHIELDED SHIPMENT SHOOTING SHOTGUNS SHOULDER SHROUDED SHRUGGED SHUTTING SIGNALER SILENCER SINISTER SKELETAL SLEEPING SLIGHTLY SMOOTHLY SNEAKING SOFTWARE SOLDIERS SOLITARY SOLUTION SOMEWHAT SOUTHERN SPEAKERS SPECTRAL SPEECHES SPEEDING SPENDING SPLINTER SPYGLASS STAIRWAY STANDARD STANDING STARSHIP STARTING STATUARY STEALING STEALTHY STEMMING STILETTO STRAIGHT STRENGTH STRIKING STRONGER STRUGGLE STUDENTS STUDYING STUMBLED STUMBLES STUNNERS SUBJECTS SUBURBAN SUCCEEDS SUDDENLY SUFFERED SUNDRIES SUPERIOR SUPPLIED SUPPLIES SUPPOSED SURPRISE SURROUND SURVIVAL SURVIVED SURVIVOR SYNOPSES SYNOPSIS TACTICAL TEMPORAL TENSIONS THANKFUL THINKING THOUGHTS THOUSAND THRIVING THROWERS THROWING TIAJUANA TIMELINE TOGETHER TOMATOES TORTURED TRACKING TRAINING TRAITORS TRANSFER TRANSMIT TRAPDOOR TRAVELED TREASURE TRINKETS TRIPPING TROUBLES TRUSTING TWILIGHT TWITCHES ULTIMATE UNCOMMON UNCOVERS UNDERWAY UNLIKELY UNLOCKED UNMANNED UNRAVELS UNVEILED UNWANTED VILLAGER VILLAGES VIOLENCE VIRTURAL VISITORS VOLATILE WANDERED WARRIORS WATCHFUL WEAPONRY WELCOMED WHATEVER WHENEVER WHISTLED WILDFIRE WITHDRAW WRECKAGE","9":"ABANDONED ABSORBING ACCEPTING ACCOMPANY ACCORDING ADDRESSED ADVENTURE ADVERTISE AFTERNOON AGREEMENT AMBITIONS AMERICANS AMPLIFIES ANNOUNCES APARTMENT APOLOGIZE ARMADILLO ARRANGING ARTIFACTS ASCENSION ASSAULTED ASSISTANT ATTACKERS ATTEMPTED ATTENTION AUTHORITY AUTOMATED AVAILABLE AWAKENING BACKSTABS BANDOLEER BARNSTORM BARTERING BASICALLY BATHROOMS BATTERIES BEAUTIFUL BEGINNING BELIEVING BELONGING BLACKJACK BLASPHEMY BLOODLUST BLOODSHED BODYGUARD BREAKFAST BRIEFCASE BROADCAST BRUTALITY BUILDINGS CANISTERS CAPTURING CARDINALS CARPETING CARRIAGES CATACOMBS CATHEDRAL CERTAINLY CHALLENGE CHARACTER CHEMICALS CHEMISTRY CHILDLIKE CHITINOUS CIRCUITRY CLOCKWORK CLUSTERED CLUTTERED COCKROACH COLLECTED COLLECTOR COMMANDED COMMITTEE COMMUNITY COMPANIES COMPLETES COMPUTERS CONCEALED CONCERNED CONDUCTED CONFUSING CONQUORER CONSIDERS CONSISTED CONSTRUCT CONTAINED CONTINUED CONVERTED CONVICTED CONVINCED CONVINCES CORPORATE CORRECTLY COUNTDOWN COUNTRIES COURTYARD CREATURES CRIMINALS CRUMBLING CURIOSITY CURRENTLY CUSTOMERS DANGEROUS DECISIONS DEDICATED DEFEATING DEFENDERS DEFENSIVE DEFORMITY DELIMITER DELIVERED DEPENDING DESERTERS DESPERATE DESTROYED DETERMINE DETERRENT DETHRONED DEVELOPED DIFFERENT DIFFICULT DIRECTION DISAGREES DISAPPEAR DISCOVERY DISGRACED DISGUISES DISGUSTED DISPARATE DISPLAYED DISTANCES DIVISIONS DOCTRINES DOCUMENTS DOWNRIGHT DURASTEEL DWINDLING ELABORATE ELIMINATE ELSEWHERE EMERGENCY ENCOUNTER ENDORPHIN ENGINEERS ENTRANCES EQUIPMENT ESTABLISH EVERYTIME EXCHANGED EXECUTION EXPENSIVE EXPLORING EXPLOSIVE EXPRESSES EXTENSIVE EXTREMELY FANATICAL FAVORABLE FEARFULLY FEROCIOUS FINALIZES FIREFIGHT FLATTENED FLAVORING FOLLOWERS FOLLOWING FOOTSTEPS FORBIDDEN FORGOTTEN FORTIFIED FORTITUDE FURNITURE GATHERING GENERALLY GENERATED GENERATOR GENTLEMAN GLADIATOR GODFATHER GOSSIPING GRADUALLY GRAPPLING GRATITUDE GROTESQUE GUARDIANS GYMNASIUM HANDCUFFS HAPPENING HAPPINESS HARNESSED HEALTHIER HIGHTOWER HISTORIES HOLOCAUST HONORABLE HUMANKIND HURRIEDLY IDENTICAL IGNORANCE ILLNESSES IMMEDIATE IMPLANTED IMPORTANT IMPROVING INCESSANT INCLUDING INCREASED INDICATED INFLUENCE INITIALLY INITIATES INNERMOST INNOCENTS INSISTENT INSTANTLY INSTINCTS INTELLECT INTERCEPT INTERFACE INTERIORS INTRICATE INTRUSION INVENTORS INVOLVING ISOLATION JAILBREAK KIDNAPPED KNOWLEDGE LEGENDARY LEUTENANT LISTENING LITERALLY LOCATIONS LOCKPICKS MACHINERY MAGICIANS MAGNITUDE MARAUDERS MARAUDING MARVELOUS MECHANISM MENTIONED MERCHANTS MERCILESS MESSIANIC MICROCHIP MICROWAVE MONASTERY MONITORED MONOBLADE MONOCOLOR MONSTROUS MOONSHINE MOUNTAINS MURDEROUS MUTATIONS NECESSARY NEGOTIATE NIGHTCLUB NORTHWEST NOTORIOUS OBJECTIVE OBTAINING OBVIOUSLY OCCASIONS OCCUPANTS OCCUPYING OFFICIALS OFFSPRING OPERATING OPERATION OTHERWISE OUTSIDERS OUTSKIRTS OVERMATCH OVERPRICE OVERTHROW PACIFISTS PAINTINGS PANTHEIST PARALYSES PARTICLES PATIENTLY PATROLLED PENDELTON PERFORMED PERIMETER PERSONNEL PIERCINGS PLUNDERED POISONING POISONOUS PONDEROUS POSITIONS POSSESSES PRAGMATIC PRECISION PREDATORS PREPARING PRESENTED PRIMARILY PRIMITIVE PRISONERS PROCESSOR PROJECTOR PROLONGED PROTECTED PURIFYING QUALITIES QUESTIONS RADIATION RAMBLINGS RANSACKED REALISTIC REARGUARD RECEIVING RECEPTORS RECOGNIZE RECOVERED RECYCLING REFERENCE REFRESHED REGARDING REGULATES RELEASERS RELEASING RELIGIONS RELIGIOUS REMAINING REMINDING RENOVATED REPAIRING REPELLENT REPLICATE REPRESSED REPRIMAND REQUIRING RESEMBLES RESERVOIR RESIDENCE RESIDENTS RESILIENT RESOURCES RESPECTED RETREATED RETURNING REVERENCE SACRIFICE SALVATION SANCTUARY SCATTERED SCIENTIST SCORPIONS SCRIPTING SCRUBBERS SEARCHING SECLUSION SECRETIVE SELECTING SEPARATED SEPTEMBER SERIOUSLY SERVITORS SHAMBLING SITUATION SKEPTICAL SLITHERED SNAKELIKE SOMETHING SOMETIMES SOMEWHERE SOUTHEAST SOUTHWARD SPIRITUAL SPONSORED SPREADING STARTLING STATIONED STERILIZE STOREROOM STRANGERS STRANGEST STRETCHES STRONGEST STRUCTURE STRUGGLES STUMBLING SUBJECTED SUICIDALY SUMMONING SURRENDER SURROUNDS SURVIVING SURVIVORS SUSPECTED SWIVELING TECHNICAL TELEPHONE TEMPORARY TERRIFIED TERRITORY THEREFORE THREATENS TOLERANCE TORTURING TRAVELERS TRAVELING TREATMENT TRIUMPHED TROUBLING TWOBYFOUR UNCOVERED UNDERGONE UNDERWENT UNIVERSAL UNLOCKING UNTOUCHED VAPORIZES VENGEANCE VIGILANCE VILLAGERS VIOLENTLY VIRTUALLY VOLUNTEER WANDERING WAREHOUSE WASTELAND WASTELORD WHISPERED WILLINGLY WONDERFUL WORSHIPER WRENCHING","10":"ABSOLUTELY ACCEPTANCE ACCURATELY ACCUSATION ACTIVATING ACTIVITIES ADDITIONAL ADMIRATION ADRENALINE ADVANTAGES ADVENTURES ADVERTISES AGGRESSIVE ALLEGIANCE APARTMENTS APOCALYPSE APPEARANCE APPROACHED APPROACHES ARBITRATOR ARCHITECTS ARCHPRIEST ARMAGEDDON ARMORPLAST ARTIFICIAL ASSISTANCE ASSOCIATES ATMOSPHERE ATTRACTING AUTOMOBILE BACKGROUND BEDCHAMBER BEDRAGGLED BEFRIENDED BELONGINGS BENEVOLENT BINOCULARS BLACKSTAFF BODYGUARDS BRAINWAVES BROADCASTS BUSINESSES CALCULATED CALIFORNIA CAMOUFLAGE CASUALTIES CEREMONIAL CEREMONIES CHALLENGED CHALLENGER CHARACTERS CHOKEPOINT COMMISSION COMPANIONS COMPLETELY COMPLETION COMPLEXION CONCERNING CONCLUSION CONCOCTION CONDUCTING CONFRONTED CONSIDERED CONSISTING CONSPIRACY CONSPIRING CONSTANTLY CONTAINERS CONTAINING CONTENDING CONTENTING CONTINGENT CONVERSION CROSSROADS CUCARACHAS CURRICULUM CUTTHROATS DECIMATING DEFINITELY DEFINITION DELIGHTING DELIVERING DEPARTMENT DESCENDENT DESCENDING DESTROYING DETERMINED DIFFERENCE DIRECTIONS DISCIPLINE DISCOURAGE DISCOVERED DISHEVELED DISPLEASED DISPOSABLE DISSIPATES DISTURBING DOMINATION DOWNSTAIRS ELECTRICAL ELECTRONIC EMBODIMENT EMPLOYMENT ENCAMPMENT ENCOUNTERS ENCOURAGED ENDORPHINS ENVISIONED EQUIVALENT ERADICATES ESPECIALLY EVENTUALLY EVERYTHING EVERYWHERE EXCHANGERS EXCHANGING EXECUTIONS EXPEDITION EXPLOSIONS EXPLOSIVES FACILITIES FLASHLIGHT FLOURISHED FLOURISHES FOOTPRINTS FORCEFIELD FREQUENTLY FUNCTIONAL FUTURISTIC GENERATION GEOTHERMAL GLADIATORS GOVERNMENT HEIGHTENED HESITATION HISTORICAL HYPERLIGHT IMPOSSIBLE INCENDIARY INCREASING INCREDIBLE INCREDIBLY INDIVIDUAL INEVITABLE INEVITABLY INFILTRATE INHIBITORS INITIATION INSPECTION INSTRUCTOR INTENTIONS INTERFERES INTRODUCED INTRODUCES IRRADIATED KNIGHTHOOD LABORATORY LEADERLESS LEADERSHIP LIEUTENANT LIFESTYLES MAINSTREAM MAINTAINED MALEVOLENT MECHANICAL MEDITATION MONITORING MONOLITHIC MUTATIONAL MYSTERIOUS NECROPOLIS OBLITERATE OCCUPATION OFFICIALLY OPERATIONS OSTRACIZED OUTNUMBERS OUTRAGEOUS OVERLOOKED PEACEFULLY PERCENTAGE PERFORMERS PERSEVERED PHILOSOPHY PINPOINTED POPULATION POSSESSION PROCESSING PROCESSION PROCLAIMED PRODUCTION PRODUCTIVE PROGRESSES PROJECTION PROSPERITY PROTECTING PROTECTION PROTECTIVE PROVISIONS QUANTITIES RAMSHACKLE RANSACKING REASONABLY REBELLIOUS RECOGNIZES RECREATING RECRUITING RECUPERATE REFERENCES REINFORCED RELATIVELY REMAINDERS REMEMBERED REPUTATION RESEMBLING RESISTANCE RESOUNDING RESTAURANT RESTRICTED RETALIATED REVOLUTION SACRIFICED SACRIFICES SCANDALOUS SCAVENGERS SCAVENGING SCHEMATICS SCIENTIFIC SCIENTISTS SCULPTURES SEPARATING SEPARATION SETTLEMENT SITUATIONS SKYSCRAPER SOUTHWARDS SPECIALIZE STARVATION STIMULATED STOREROOMS STRANGLERS STRATEGIES STRATEGIST STRETCHING STRONGHOLD STRUCTURES SUCCESSFUL SUGGESTION SUNGLASSES SUPPRESSER SURRENDERS SURROUNDED SUSPICIOUS TAPESTRIES TECHNICIAN TECHNOLOGY TELEVISION THEMSELVES THEREAFTER THROUGHOUT TOOTHBRUSH TREATMENTS UNDERGOING UNDERNEATH UNDERSTAND UNDERWATER UNDETECTED UNEXPECTED UNFAITHFUL UNPREPARED VANQUISHED VEGETABLES VEHEMENTLY VOLUNTEERS VULNERABLE WASTELORDS WIDESPREAD WORSHIPERS WORTHINESS XENOPHOBES","11":"ACCELERATES ACCESSORIES ACCOMPANIED ACKNOWLEDGE AGRICULTURE ANIMALISTIC ANNIHILATED APPROPRIATE APPROXIMATE ASSASSINATE ATMOSPHERIC BACKGROUNDS BARTERTOWNE BECKONINGLY BLASPHEMERS BOMBARDMENT BRAINWASHED BROTHERHOOD CAMOUFLAGED CANDELABRAS CATEGORIZED CHALLENGING CHARISMATIC CHIMPANZEES COMBINATION COMFORTABLE CONNECTIONS CONSTRUCTED CONTAINMENT CONTROLLING COUNTERMAND DECEPTIVELY DESCENDANTS DESCRIPTION DESPERATELY DESTRUCTION DESTRUCTIVE DEVASTATION DISAPPEARED DISCIPLINES DISCOVERIES DISCOVERING DISMEMBERED DISTINGUISH DISTRUSTFUL EFFECTIVELY ELECTRICITY ELECTRIFIED ELECTRONICS ELIMINATING EMANCIPATED EMBROIDERED ENGINEERING ERRATICALLY ESSENTIALLY EXAMINATION EXCLUSIVELY EXPERIENCED EXPERIENCES EXPERIMENTS EXPLANATION FREELOADERS FURNISHINGS GENERATIONS GRANDFATHER HOLOGRAPHIC HOSPITALITY IMMEDIATELY IMPORTANTLY INDEPENDENT INDIVIDUALS INFATICALLY INFESTATION INFLUENTIAL INFORMATION INGREDIENTS INHABITANTS INSTRUMENTS INTELLIGENT INTERESTING INTERROGATE LOBOTOMIZED MAINTENANCE MANUFACTURE MASTERFULLY MISTRUSTFUL MISTRUSTING NIGHTVISION NONDESCRIPT NOTORIOUSLY OBSERVATION OPPORTUNITY OVERCROWDED OVERLOADING OVERLOOKING OVERPOWERED OVERWHELMED PARTITIONED PERMANENTLY PERPETRATOR PERSECUTION PERSONALITY POPULATIONS POSSIBILITY PRIESTESSES PROGRAMMING RADIOACTIVE RANGEFINDER RECOGNITION RECTANGULAR RELUCTANTLY REMEMBERING REPRIMANDED RESEARCHING RESIDENTIAL RESPONSIBLE SETTLEMENTS SHOPLIFTING SNAKEKEEPER STOREHOUSES SURROUNDING SURVIVALIST SYNTHESIZED TECHNICIANS TELEVISIONS TEMPERATURE TEMPORARILY THREATENING TRANSMITTER TREACHEROUS UNBEKNOWNST UNBELIEVERS UNCONSCIOUS UNDERGROUND UNDRINKABLE UNIMPORTANT UNORGANIZED UNSPEAKABLE UPHOLSTERED WHEREABOUTS WORSHIPPING","12":"ABOMINATIONS ACCOMPANYING ACCOMPLISHED AFTEREFFECTS AMPHITHEATER ANNOUNCEMENT ANTICIPATING APPRECIATION APPREHENSIVE ASSASSINATED AUTHENTICITY BRAINWASHING BROADCASTING CIRCUMSTANCE CIVILIZATION CONSPIRATORS CONSTRUCTION CONTAMINATED CONVERSATION DISAPPEARING ENCOUNTERING ENHANCEMENTS EVOLUTIONARY EXECUTIONERS EXTINGUISHER GOVERNMENTAL HEADQUARTERS IMMACULATELY IMPENETRABLE INACCESSIBLE INCREASINGLY INDEFINITELY INFILTRATION INITIATEHOOD INTELLIGENCE INTERROGATED INVESTIGATES LABORATORIES LOUDSPEAKERS MAGNETICALLY NORTHERNMOST OCCASIONALLY ORGANIZATION OVERWHELMING PARTICULARLY PARTNERSHIPS PUPPETMASTER PURIFICATION QUARTERSTAFF QUESTIONABLE RECUPERATING RELATIONSHIP REPLENISHING REPRIMANDING RESURRECTION SECLUSIONIST SPECIFICALLY SPOKESPERSON SUBTERRANEAN SUCCESSFULLY SURROUNDINGS SURVEILLANCE SURVIVALISTS SYMPATHIZERS TECHNOLOGIES THOUGHTFULLY TRANQUILLITY TRANSCRIBING TRANSMISSION TRANSMITTERS TRIUMPHANTLY UNAUTHORIZED WALKIETALKIE"};
+  const BANK = {};
+  Object.keys(WORD_BANK).forEach(function(k){ BANK[k] = WORD_BANK[k].split(' '); });
+
+  /* ============================================================
+     随机数（可播种，便于复现）
+     ============================================================ */
+  function mulberry32(a){
+    return function(){
+      a |= 0; a = a + 0x6D2B79F5 | 0;
+      let t = Math.imul(a ^ a >>> 15, 1 | a);
+      t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+  }
+  function makeRng(seed){
+    const f = mulberry32(seed >>> 0);
+    return {
+      next: f,
+      int: function(a, b){ return a + Math.floor(f() * (b - a + 1)); },
+      pick: function(arr){ return arr[Math.floor(f() * arr.length)]; },
+      chance: function(p){ return f() < p; },
+      shuffle: function(arr){
+        const a = arr.slice();
+        for (let i = a.length - 1; i > 0; i--){
+          const j = Math.floor(f() * (i + 1));
+          const t = a[i]; a[i] = a[j]; a[j] = t;
+        }
+        return a;
+      }
+    };
+  }
+  // 任意字符串 -> uint32（FNV-1a + murmur3 finalizer）：?seed=任意文本 也能复现题序
+  function hashSeed(str){
+    let h = 2166136261 >>> 0;
+    for (let i = 0; i < str.length; i++){
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 16777619) >>> 0;
+    }
+    h ^= h >>> 16; h = Math.imul(h, 0x85ebca6b) >>> 0;
+    h ^= h >>> 13; h = Math.imul(h, 0xc2b2ae35) >>> 0;
+    return (h ^ (h >>> 16)) >>> 0;
+  }
+
+  /* ============================================================
+     坐标：cell 索引 = (col * ROWS + row) * WIDTH + x
+     ============================================================ */
+  function ci(col, row, x){ return (col * ROWS + row) * WIDTH + x; }
+  function gToIdx(row, g){ return ci(g < WIDTH ? 0 : 1, row, g % WIDTH); }
+  function idxToPos(idx){
+    const slot = Math.floor(idx / WIDTH), x = idx % WIDTH;
+    const col = Math.floor(slot / ROWS), row = slot % ROWS;
+    return { row: row, g: col * WIDTH + x, col: col, x: x };
+  }
+
+  /* ============================================================
+     DOM
+     ============================================================ */
+
+  // 把作者署名锁成固定值：页脚、document.title、meta、调试钩子都只能等于 AUTHOR
+  function lockAuthor(){
+    const el = $('authorCredit');
+    if (el){
+      function paint(){
+        el.textContent = '作者：';
+        const b = document.createElement('b');
+        b.textContent = AUTHOR;
+        el.appendChild(b);
+        try {
+          el.setAttribute('data-author', AUTHOR);
+          el.setAttribute('contenteditable', 'false');
+        } catch (err) {}
+      }
+      function intact(){
+        return el.textContent === '作者：' + AUTHOR
+          && el.children.length === 1 && el.children[0].tagName === 'B'
+          && el.getAttribute('contenteditable') === 'false'
+          && el.getAttribute('data-author') === AUTHOR;
+      }
+      paint();
+      if (typeof MutationObserver !== 'undefined'){
+        let fixing = false;
+        try {
+          new MutationObserver(function(){
+            if (fixing || intact()) return;
+            fixing = true;
+            paint();
+            fixing = false;
+          }).observe(el, { childList: true, characterData: true, subtree: true, attributes: true, attributeFilter: ['contenteditable', 'data-author'] });
+        } catch (err) {}
+      }
+    }
+    try {
+      const meta = document.querySelector('meta[name="author"]');
+      if (meta) meta.setAttribute('content', AUTHOR);
+      const cp = document.querySelector('meta[name="copyright"]');
+      if (cp) cp.setAttribute('content', AUTHOR);
+      const baseTitle = String(document.title || '').replace(/\s*·\s*作者\s+.*$/, '');
+      const wantTitle = baseTitle + ' · 作者 ' + AUTHOR;
+      document.title = wantTitle;
+      const titleEl = document.querySelector('title');
+      if (titleEl && typeof MutationObserver !== 'undefined'){
+        let fixingT = false;
+        try {
+          new MutationObserver(function(){
+            if (fixingT) return;
+            if (document.title === wantTitle) return;
+            fixingT = true;
+            titleEl.textContent = wantTitle;
+            fixingT = false;
+          }).observe(titleEl, { childList: true, characterData: true, subtree: true });
+        } catch (err) {}
+      }
+    } catch (err) {}
+  }
+
+  function $(id){ return document.getElementById(id); }
+
+  // 旧 WebView（iOS<14 / 旧 X5）没有 replaceChildren：退化为清空后 append
+  function setKids(el, node){
+    if (typeof el.replaceChildren === 'function'){
+      if (node === undefined) el.replaceChildren(); else el.replaceChildren(node);
+      return;
+    }
+    while (el.firstChild) el.removeChild(el.firstChild);
+    if (node !== undefined) el.appendChild(node);
+  }
+
+  // URLSearchParams 兜底（很旧的 X5 内核没有）
+  function makeQuery(search){
+    if (typeof URLSearchParams !== 'undefined') return new URLSearchParams(search);
+    const map = {};
+    String(search || '').replace(/^\?/, '').split('&').forEach(function(kv){
+      if (!kv) return;
+      const i = kv.indexOf('=');
+      const k = decodeURIComponent((i < 0 ? kv : kv.slice(0, i)).replace(/\+/g, ' '));
+      const v = i < 0 ? '' : decodeURIComponent(kv.slice(i + 1).replace(/\+/g, ' '));
+      if (!(k in map)) map[k] = v;
+    });
+    return {
+      has: function(k){ return Object.prototype.hasOwnProperty.call(map, k); },
+      get: function(k){ return Object.prototype.hasOwnProperty.call(map, k) ? map[k] : null; }
+    };
+  }
+  const gridEl = $('grid'), logEl = $('log'), attLine = $('attLine');
+  const hdrTitle = $('hdrTitle'), hdrSub = $('hdrSub');
+  const screenEl = $('screen'), crtEl = $('crt'), powerBtn = $('powerBtn');
+  const overlayEl = $('overlay'), ovBig = $('ovBig'), ovSub = $('ovSub');
+  const statRound = $('statRound'), statTier = $('statTier');
+  const statWon = $('statWon'), statLost = $('statLost');
+  const statStreak = $('statStreak'), statScore = $('statScore'), streakTag = $('streakTag'), streakBox = $('streakBox');
+  const bestStreakEl = $('bestStreak'), bestScoreEl = $('bestScore'), bestRoundEl = $('bestRound');
+  const btnDaily = $('btnDaily'), dailyBestEl = $('dailyBest');
+  const seedInput = $('seedInput'), seedApply = $('seedApply');
+  const intBlocksEl = $('intBlocks'), intMinus = $('intMinus'), intPlus = $('intPlus');
+  const intVal = $('intVal'), intSub = $('intSub');
+  let cellEls = [];
+
+  /* ============================================================
+     全局状态
+     ============================================================ */
+  let S = null;                       // 当前一局
+  let roundNo = 0;
+  const stats = { won: 0, lost: 0 };
+  let fixedSeed = null, forcedTier = null, soundOn = true;   // fixedSeed：字符串种子（任意文本），null = 随机
+  let intLevel = DEFAULT_INT;          // 智力 1..10：越高候选词越多、越难（与原版相反）
+  let timeouts = [], intervals = [];
+  let skipUntil = 0;
+  let powerOn = true, userActed = false;
+
+  // ---------- 战绩 / 记录（localStorage 只存最高纪录，不存当前局） ----------
+  const SAVE_KEY = 'aether_sys_hack_v1';
+  let streak = 0, score = 0;
+  const best = { streak: 0, score: 0, round: 1 };
+  let dailyBest = { date: '', round: 0 };
+
+  function pad2(n){ return (n < 10 ? '0' : '') + n; }
+  function todayKey(){
+    const d = new Date();
+    return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+  }
+  function dailySeed(){ return 'daily-' + todayKey(); }
+  function dailyTodayBest(){ return dailyBest.date === todayKey() ? dailyBest.round : 0; }
+
+  function loadRecords(){
+    try {
+      const raw = localStorage.getItem(SAVE_KEY);
+      if (!raw) return;
+      const d = JSON.parse(raw) || {};
+      best.streak = Math.max(0, d.bestStreak | 0);
+      best.score = Math.max(0, d.bestScore | 0);
+      best.round = Math.max(1, d.bestRound | 0);
+      dailyBest.date = typeof d.dailyDate === 'string' ? d.dailyDate : '';
+      dailyBest.round = Math.max(0, d.dailyRound | 0);
+    } catch (err) {}
+  }
+  function saveRecords(){
+    try {
+      localStorage.setItem(SAVE_KEY, JSON.stringify({
+        bestStreak: best.streak, bestScore: best.score, bestRound: best.round,
+        dailyDate: dailyBest.date, dailyRound: dailyBest.round
+      }));
+    } catch (err) {}
+  }
+  function buzz(pattern){
+    try { if (navigator.vibrate) navigator.vibrate(pattern); } catch (err) {}
+  }
+
+  (function parseQuery(){
+    const q = makeQuery(location.search);
+    if (q.has('seed')){
+      const raw = q.get('seed');
+      if (raw && raw.length <= 64) fixedSeed = raw;   // 任意文本都行（123563 / 2026 / 中文…），不要求是数字
+    }
+    if (q.has('tier')){
+      const t = q.get('tier').toLowerCase();
+      const names = { '1':'novice','novice':'novice','2':'advanced','advanced':'advanced',
+                      '3':'expert','expert':'expert','4':'master','master':'master' };
+      if (names[t]) forcedTier = names[t];
+    }
+    if (q.has('int')){
+      const v = parseInt(q.get('int'), 10);
+      if (!isNaN(v)) intLevel = Math.max(INT_MIN, Math.min(INT_MAX, v));
+    }
+    if (q.get('mute') === '1') soundOn = false;
+  })();
+
+  // 把 seed / int 同步到地址栏（可复制分享；file:// 下不支持则静默忽略）
+  function syncUrl(){
+    try {
+      const u = new URL(location.href);
+      if (fixedSeed != null) u.searchParams.set('seed', fixedSeed); else u.searchParams.delete('seed');
+      if (intLevel !== DEFAULT_INT) u.searchParams.set('int', String(intLevel)); else u.searchParams.delete('int');
+      history.replaceState(null, '', u.toString());
+    } catch (err) {}
+  }
+
+  // 页面内种子输入框：按任意文本重开第 1 台
+  function applySeed(){
+    const raw = seedInput.value.trim();
+    fixedSeed = raw ? raw.slice(0, 64) : null;
+    seedInput.value = fixedSeed != null ? fixedSeed : '';
+    roundNo = 1;
+    syncUrl();
+    startRound();
+  }
+
+  // ---------- 智力调节（1..10，越高候选词越多、越难） ----------
+  const INT_LABELS = ['轻松', '轻松', '标准', '标准', '进阶', '进阶', '困难', '困难', '硬核', '硬核'];
+
+  function buildIntBlocks(){
+    for (let lv = INT_MIN; lv <= INT_MAX; lv++){
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'intblk'; b.dataset.lv = lv; b.tabIndex = -1;
+      b.title = 'INT ' + lv + ' · ' + INT_COUNTS[lv - 1] + ' 词 · ' + INT_LABELS[lv - 1];
+      b.setAttribute('aria-label', '智力 ' + lv + '，' + INT_COUNTS[lv - 1] + ' 个候选词，' + INT_LABELS[lv - 1]);
+      intBlocksEl.appendChild(b);
+    }
+  }
+
+  function renderInt(){
+    const blocks = intBlocksEl.children;
+    for (let i = 0; i < blocks.length; i++) blocks[i].classList.toggle('on', i < intLevel);
+    intBlocksEl.setAttribute('aria-valuenow', String(intLevel));
+    intBlocksEl.setAttribute('aria-valuetext', '智力 ' + intLevel + '，' + INT_COUNTS[intLevel - 1] + ' 个候选词，' + INT_LABELS[intLevel - 1]);
+    intMinus.disabled = intLevel <= INT_MIN;
+    intPlus.disabled = intLevel >= INT_MAX;
+    intVal.textContent = (intLevel < 10 ? '0' : '') + intLevel;
+    intSub.textContent = '· ' + INT_COUNTS[intLevel - 1] + ' 词 · ' + INT_LABELS[intLevel - 1];
+  }
+
+  function setInt(lv){
+    lv = Math.max(INT_MIN, Math.min(INT_MAX, lv | 0));
+    if (lv === intLevel) return;
+    intLevel = lv;
+    roundNo = 1;
+    syncUrl();
+    renderInt();
+    if (userActed) sfx.key();
+    startRound();
+  }
+
+  // 难度递进：前 8 台按 新手→高级→专家→大师 逐步升级，之后每台随机
+  function tierIndexForRound(n){
+    if (forcedTier) return Math.max(0, TIERS.findIndex(function(t){ return t.id === forcedTier; }));
+    if (n <= 8) return Math.min(TIERS.length - 1, Math.floor((n - 1) / 2));
+    return Math.floor(Math.random() * TIERS.length);
+  }
+
+  /* ============================================================
+     音效（WebAudio 合成，无外部资源）
+     ============================================================ */
+  let actx = null, master = null;
+  function ensureAudio(){
+    if (!actx){
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      actx = new AC();
+      master = actx.createGain();
+      master.gain.value = 0.16;
+      master.connect(actx.destination);
+    }
+    if (actx.state === 'suspended') actx.resume();
+    return actx;
+  }
+  function tone(freq, dur, type, vol, when, slideTo){
+    if (!soundOn || !userActed) return;
+    const ctx = ensureAudio(); if (!ctx) return;
+    const t0 = ctx.currentTime + (when || 0);
+    const o = ctx.createOscillator(), g = ctx.createGain();
+    o.type = type || 'square';
+    o.frequency.setValueAtTime(freq, t0);
+    if (slideTo) o.frequency.exponentialRampToValueAtTime(Math.max(20, slideTo), t0 + dur);
+    g.gain.setValueAtTime(0.0001, t0);
+    g.gain.exponentialRampToValueAtTime(vol == null ? 0.7 : vol, t0 + 0.006);
+    g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+    o.connect(g); g.connect(master);
+    o.start(t0); o.stop(t0 + dur + 0.03);
+  }
+  const sfx = {
+    key: function(){ tone(1150, 0.016, 'square', 0.35); },
+    err: function(){ tone(170, 0.11, 'sawtooth', 0.7); tone(120, 0.16, 'square', 0.55, 0.09); },
+    dud: function(){ tone(520, 0.06, 'square', 0.6); tone(660, 0.07, 'square', 0.55, 0.06); },
+    replenish: function(){ [660, 880, 1100].forEach(function(f, i){ tone(f, 0.07, 'square', 0.55, i * 0.065); }); },
+    ok: function(){ [523, 659, 784, 1047].forEach(function(f, i){ tone(f, 0.13, 'square', 0.6, i * 0.085); }); },
+    lock: function(){ tone(95, 0.45, 'sawtooth', 0.7, 0, 60); tone(72, 0.5, 'square', 0.5, 0.2); },
+    tick: function(){ tone(440, 0.03, 'square', 0.3); },
+    tap: function(){ tone(300, 0.022, 'square', 0.22); },
+    type: function(){ tone(1250 + Math.random() * 500, 0.013, 'square', 0.22); },
+    powerOff: function(){ tone(420, 0.2, 'sawtooth', 0.5, 0, 70); },
+    powerOn: function(){ tone(130, 0.28, 'sine', 0.45, 0, 760); tone(880, 0.05, 'square', 0.35, 0.3); },
+    alarm: function(){ tone(112, 0.14, 'sine', 0.6); tone(98, 0.2, 'sine', 0.55, 0.16); },
+    streakUp: function(){ [784, 988, 1175, 1568].forEach(function(f, i){ tone(f, 0.11, 'square', 0.5, 0.34 + i * 0.075); }); }
+  };
+
+  /* ============================================================
+     计时器
+     ============================================================ */
+  function setTimer(fn, ms){ timeouts.push(setTimeout(fn, ms)); }
+  function clearTimers(){
+    timeouts.forEach(clearTimeout); timeouts = [];
+    intervals.forEach(clearInterval); intervals = [];
+  }
+
+  /* ============================================================
+     题目生成（每局全新：随机词长/词数/单词/位置/乱码/地址/括号）
+     ============================================================ */
+  function hasLettersBetween(cells, cellWord, l, r){
+    for (let i = l + 1; i < r; i++) if (cellWord[i] >= 0) return true;
+    return false;
+  }
+
+  // 统计“有效括号对”：同一行内成对、且中间没有完整单词
+  function countValidPairs(cells, cellWord){
+    let n = 0;
+    for (let col = 0; col < COLS; col++){
+      for (let row = 0; row < ROWS; row++){
+        for (let x = 0; x < WIDTH; x++){
+          const oi = OPENERS.indexOf(cells[ci(col, row, x)].ch);
+          if (oi < 0) continue;
+          const close = CLOSERS[oi];
+          for (let j = x + 1; j < WIDTH; j++){
+            if (cells[ci(col, row, j)].ch === close){
+              if (!hasLettersBetween(cells, cellWord, ci(col, row, x), ci(col, row, j))) n++;
+              break;
+            }
+          }
+        }
+      }
+    }
+    return n;
+  }
+
+  // 找出某一行内所有“没有字母”的连续段（可嵌入括号对）
+  function junkRuns(cellWord){
+    const runs = [];
+    for (let col = 0; col < COLS; col++){
+      for (let row = 0; row < ROWS; row++){
+        let start = 0;
+        for (let x = 0; x <= WIDTH; x++){
+          const letter = x < WIDTH && cellWord[ci(col, row, x)] >= 0;
+          if (letter || x === WIDTH){
+            if (x - start >= 2) runs.push({ col: col, row: row, a: start, b: x - 1 });
+            start = x + 1;
+          }
+        }
+      }
+    }
+    return runs;
+  }
+
+  function buildBoardOnce(rng, tier, count){
+    const len = rng.int(tier.minL, tier.maxL);
+    const pool = BANK[len];
+    const picked = rng.shuffle(pool).slice(0, count);
+    const solution = picked[rng.int(0, count - 1)];
+
+    // 1) 全部填满乱码
+    const cells = new Array(CELLS);
+    for (let i = 0; i < CELLS; i++) cells[i] = { ch: JUNK[rng.int(0, JUNK.length - 1)] };
+    const cellWord = new Int16Array(CELLS).fill(-1);
+
+    // 2) 把候选词放进随机行（每行最多一个词，互不重叠）
+    const slotOrder = rng.shuffle(Array.from({ length: SLOTS }, function(_, i){ return i; }));
+    const words = [];
+    for (let k = 0; k < picked.length; k++){
+      const w = picked[k], slot = slotOrder[k];
+      const col = slot < ROWS ? 0 : 1, row = slot % ROWS;
+      const x = rng.int(0, WIDTH - len);
+      const id = words.length, idxs = [];
+      for (let i = 0; i < len; i++){
+        const idx = ci(col, row, x + i);
+        cells[idx].ch = w[i];
+        cellWord[idx] = id;
+        idxs.push(idx);
+      }
+      words.push({ id: id, w: w, col: col, row: row, x: x, cells: idxs,
+                   isSolution: w === solution, removed: false });
+    }
+
+    // 3) 保证至少存在 3 个可用括号对（乱码里天然出现的也算）
+    let guard = 0;
+    while (countValidPairs(cells, cellWord) < 3 && guard++ < 80){
+      const runs = junkRuns(cellWord);
+      if (!runs.length) break;
+      const run = runs[rng.int(0, runs.length - 1)];
+      const t = rng.int(0, 3);
+      const p = rng.int(run.a, run.b - 1), q = rng.int(p + 1, run.b);
+      cells[ci(run.col, run.row, p)].ch = OPENERS[t];
+      cells[ci(run.col, run.row, q)].ch = CLOSERS[t];
+    }
+
+    // 4) 随机十六进制地址（每行步进 0xC = 12 字节，先左栏后右栏连续）
+    const base = rng.int(0x0300, 0xD000);
+    const addr = [];
+    for (let s = 0; s < SLOTS; s++){
+      addr.push('0x' + ((base + s * 0xC) & 0xFFFF).toString(16).toUpperCase());
+    }
+
+    return { len: len, count: count, words: words, cells: cells, cellWord: cellWord,
+             addr: addr, solution: solution };
+  }
+
+  /* 可推理性判定（只看候选词）：
+     1) 最优打法能在 4 次尝试内必定锁定答案；
+     2) 至少 60% 的候选词拿来当“第一猜”时，之后仍能在剩余次数内必定锁定答案。
+     不满足就整盘重抽（继续消耗同一个 rng 流，因此 ?seed 仍然可复现）。 */
+  function boardFairness(words){
+    const n = words.length, L = words[0].w.length;
+    const ws = words.map(function(w){ return w.w; });
+    const memo = new Map();
+    function lik(a, b){ let c = 0; for (let i = 0; i < L; i++) if (a[i] === b[i]) c++; return c; }
+    function canAnchor(set, cap){
+      if (set.length <= 1) return true;
+      if (cap <= 1) return false;
+      const key = cap + '|' + set.join('');
+      const hit = memo.get(key);
+      if (hit !== undefined) return hit;
+      let ok = false;
+      for (let gi = 0; gi < set.length && !ok; gi++){
+        const g = set[gi];
+        const buckets = new Map();
+        for (let xi = 0; xi < set.length; xi++){
+          const x = set[xi];
+          if (x === g) continue;
+          const v = lik(g, x);
+          const arr = buckets.get(v);
+          if (arr) arr.push(x); else buckets.set(v, [x]);
+        }
+        let allOk = true;
+        buckets.forEach(function(part){ if (allOk && !canAnchor(part, cap - 1)) allOk = false; });
+        if (allOk) ok = true;
+      }
+      memo.set(key, ok);
+      return ok;
+    }
+    if (!canAnchor(ws, 4)) return { within4: false, safeFrac: 0 };
+    let safe = 0;
+    for (let i = 0; i < ws.length; i++){
+      const g = ws[i];
+      const buckets = new Map();
+      for (let j = 0; j < ws.length; j++){
+        const x = ws[j];
+        if (x === g) continue;
+        const v = lik(g, x);
+        const arr = buckets.get(v);
+        if (arr) arr.push(x); else buckets.set(v, [x]);
+      }
+      let allOk = true;
+      buckets.forEach(function(part){ if (allOk && !canAnchor(part, 3)) allOk = false; });
+      if (allOk) safe++;
+    }
+    return { within4: true, safeFrac: safe / n };
+  }
+
+  // 按智力档生成：始终保证最优打法 4 步内必锁定答案；安全首猜占比不低于 INT_MIN_SAFE[智力-1]
+  function buildBoard(rng, tier, count, intLv){
+    const minSafe = INT_MIN_SAFE[Math.max(0, Math.min(9, (intLv || DEFAULT_INT) - 1))];
+    let fallback = null, last = null;
+    for (let attempt = 0; attempt < 80; attempt++){
+      const b = buildBoardOnce(rng, tier, count);
+      last = b;
+      const f = boardFairness(b.words);
+      if (f.within4){
+        if (f.safeFrac >= minSafe - 1e-9) return b;
+        if (!fallback) fallback = b;
+      }
+    }
+    return fallback || last;
+  }
+
+  /* ============================================================
+     渲染
+     ============================================================ */
+  function renderGrid(){
+    cellEls = new Array(CELLS);
+    const frag = document.createDocumentFragment();
+    for (let row = 0; row < ROWS; row++){
+      const line = document.createElement('div'); line.className = 'gline';
+      line.style.setProperty('--r', row);
+      for (let col = 0; col < COLS; col++){
+        const a = document.createElement('span'); a.className = 'addr';
+        a.textContent = S.addr[col * ROWS + row]; line.appendChild(a);
+        const s1 = document.createElement('span'); s1.className = 'sp'; line.appendChild(s1);
+        const cs = document.createElement('span'); cs.className = 'cells';
+        for (let x = 0; x < WIDTH; x++){
+          const idx = ci(col, row, x);
+          const c = document.createElement('span'); c.className = 'cell';
+          c.textContent = S.cells[idx].ch; c.dataset.i = idx;
+          cs.appendChild(c); cellEls[idx] = c;
+        }
+        line.appendChild(cs);
+        if (col === 0){
+          const g3 = document.createElement('span'); g3.className = 'gap3'; line.appendChild(g3);
+        }
+      }
+      frag.appendChild(line);
+    }
+    setKids(gridEl, frag);
+  }
+
+  function renderAttempts(){
+    const n = Math.max(0, S.attempts);
+    let html = n + ' ATTEMPT(S) LEFT: ';
+    for (let i = 0; i < n; i++) html += '<span class="sq"></span>';
+    attLine.innerHTML = html;
+    attLine.classList.toggle('danger', n <= 1 && S.phase === 'play');
+  }
+
+  function renderLog(){
+    const frag = document.createDocumentFragment();
+    const vis = S.log.slice(-LOG_MAX);
+    for (let i = 0; i < vis.length; i++){
+      const d = document.createElement('div'); d.className = 'logline';
+      d.textContent = vis[i]; frag.appendChild(d);
+    }
+    const p = document.createElement('div'); p.className = 'logline';
+    p.appendChild(document.createTextNode('>'));
+    const b = document.createElement('span'); b.className = 'blk'; p.appendChild(b);
+    frag.appendChild(p);
+    setKids(logEl, frag);
+  }
+
+  function updateHud(){
+    statRound.textContent = roundNo;
+    statTier.textContent = S.tier.zh + ' ' + S.tier.en;
+    statWon.textContent = stats.won;
+    statLost.textContent = stats.lost;
+    statStreak.textContent = streak;
+    statScore.textContent = score;
+    streakTag.textContent = streak >= 12 ? '传说' : streak >= 8 ? '无敌' : streak >= 5 ? '火热' : streak >= 3 ? '手热' : '';
+    streakBox.classList.toggle('hot', streak >= 3);
+    bestStreakEl.textContent = best.streak;
+    bestScoreEl.textContent = best.score;
+    bestRoundEl.textContent = best.round;
+    dailyBestEl.textContent = dailyTodayBest();
+    btnDaily.classList.toggle('on', fixedSeed != null && fixedSeed === dailySeed());
+    $('btnSound').textContent = '音效：' + (soundOn ? '开' : '关');
+  }
+
+  function setCell(idx, ch){
+    S.cells[idx].ch = ch;
+    cellEls[idx].textContent = ch;
+  }
+
+  function flashScreen(){
+    crtEl.classList.remove('boot');
+    void crtEl.offsetWidth;
+    crtEl.classList.add('boot');
+  }
+
+  /* ============================================================
+     高亮：光标落在单词 → 整词；落在有效括号 → 整段；否则单字符
+     ============================================================ */
+  function findPair(idx){
+    const slot = Math.floor(idx / WIDTH), x = idx % WIDTH;
+    const col = Math.floor(slot / ROWS), row = slot % ROWS;
+    const ch = S.cells[idx].ch;
+    const oi = OPENERS.indexOf(ch);
+    if (oi >= 0){
+      const cl = CLOSERS[oi];
+      for (let j = x + 1; j < WIDTH; j++){
+        const k = ci(col, row, j);
+        if (S.cells[k].ch === cl) return { l: idx, r: k };
+      }
+      return null;
+    }
+    const p = CLOSERS.indexOf(ch);
+    if (p >= 0){
+      const op = OPENERS[p];
+      for (let j = x - 1; j >= 0; j--){
+        const k = ci(col, row, j);
+        if (S.cells[k].ch === op) return { l: k, r: idx };
+      }
+    }
+    return null;
+  }
+
+  function computeHl(){
+    const idx = gToIdx(S.cursor.row, S.cursor.g);
+    const wid = S.cellWord[idx];
+    if (wid >= 0) return S.words[wid].cells.slice();
+    const pair = findPair(idx);
+    if (pair && !hasLettersBetween(S.cells, S.cellWord, pair.l, pair.r)){
+      const out = [];
+      for (let i = pair.l; i <= pair.r; i++) out.push(i);
+      return out;
+    }
+    return [idx];
+  }
+
+  function paintHl(){
+    for (let i = 0; i < S.hl.length; i++) cellEls[S.hl[i]].classList.remove('hl');
+    S.hl = computeHl();
+    for (let i = 0; i < S.hl.length; i++) cellEls[S.hl[i]].classList.add('hl');
+  }
+
+  /* ============================================================
+     游戏规则
+     ============================================================ */
+  function pushLog(line){
+    S.log.push(line);
+    if (S.log.length > 80) S.log.shift();
+  }
+
+  function likeness(a, b){
+    let n = 0;
+    for (let i = 0; i < a.length; i++) if (a[i] === b[i]) n++;
+    return n;
+  }
+
+  function removeWord(w){
+    w.removed = true;
+    for (let i = 0; i < w.cells.length; i++){
+      const idx = w.cells[i];
+      S.cellWord[idx] = -1;
+      setCell(idx, '.');
+    }
+  }
+
+  function guessWord(wid){
+    const w = S.words[wid];
+    if (!w || w.removed) return;
+
+    pushLog('>' + w.w);
+
+    if (w.isSolution){
+      S.phase = 'won';
+      const gain = 100 + S.attempts * 50 + S.bracketBonus;
+      score += gain; streak++; stats.won++;
+      const rec = streak > best.streak || score > best.score || roundNo > best.round;
+      if (streak > best.streak) best.streak = streak;
+      if (score > best.score) best.score = score;
+      if (roundNo > best.round) best.round = roundNo;
+      const today = todayKey();
+      if (fixedSeed != null && fixedSeed === dailySeed() && (dailyBest.date !== today || roundNo > dailyBest.round)){
+        dailyBest.date = today; dailyBest.round = roundNo;
+      }
+      saveRecords();
+      updateHud();
+      attLine.classList.remove('danger');
+      pushLog('>Exact match!');
+      pushLog('>Please wait');
+      pushLog('>while system');
+      pushLog('>is accessed.');
+      renderLog();
+      sfx.ok();
+      if (streak === 3 || streak === 5 || streak === 8 || streak === 12) sfx.streakUp();
+      if (userActed) buzz([26]);
+      showOverlay('won', { gain: gain, rec: rec });
+      skipUntil = performance.now() + 400;
+      setTimer(function(){ nextRound(); }, 3200);
+      return;
+    }
+
+    S.attempts--;
+    pushLog('>Entry denied.');
+    pushLog('>' + likeness(w.w, S.solution) + '/' + S.len + ' correct.');
+    renderLog();
+    renderAttempts();
+    sfx.err();
+    if (S.attempts === 1){ sfx.alarm(); if (userActed) buzz([16, 34, 16]); }
+
+    if (S.attempts <= 0) lockOut();
+  }
+
+  function useBracket(pair){
+    const seg = [];
+    for (let i = pair.l; i <= pair.r; i++) seg.push(S.cells[i].ch);
+    const segText = seg.join('');
+    for (let i = pair.l; i <= pair.r; i++) setCell(i, '.');
+    pushLog('>' + segText);
+
+    const duds = S.words.filter(function(w){ return !w.isSolution && !w.removed; });
+
+    if (S.attempts < MAX_ATTEMPTS && (duds.length === 0 || S.rng.chance(0.22))){
+      S.attempts = MAX_ATTEMPTS;
+      S.bracketBonus += 25;
+      pushLog('>Allowance replenished.');
+      renderAttempts();
+      sfx.replenish();
+    } else if (duds.length > 0){
+      const dud = duds[S.rng.int(0, duds.length - 1)];
+      removeWord(dud);
+      S.bracketBonus += 25;
+      pushLog('>Dud removed.');
+      sfx.dud();
+    } else {
+      pushLog('>Entry denied.');
+      sfx.err();
+    }
+
+    renderLog();
+    paintHl();
+  }
+
+  function lockOut(){
+    S.phase = 'locked';
+    stats.lost++; streak = 0;
+    attLine.classList.remove('danger');
+    updateHud();
+    if (userActed) buzz([70, 40, 140]);
+    pushLog('>Terminal locked.');
+    renderLog();
+    sfx.lock();
+
+    const until = Date.now() + LOCK_SECONDS * 1000;
+    showOverlay('locked');
+    let lastSec = LOCK_SECONDS;
+    function paintLock(){
+      const left = Math.max(0, until - Date.now());
+      const sec = Math.ceil(left / 1000);
+      ovSub.innerHTML = 'PLEASE STAND BY · 密码是 <b>' + S.solution + '</b> · <b>' + sec + '</b> 秒后重新接入';
+      if (sec <= 3 && sec > 0 && sec !== lastSec) sfx.tick();
+      lastSec = sec;
+    }
+    paintLock();
+    const iv = setInterval(function(){
+      paintLock();
+      if (Date.now() >= until) clearInterval(iv);
+    }, 150);
+    intervals.push(iv);
+    setTimer(function(){ nextRound(); }, LOCK_SECONDS * 1000 + 120);
+  }
+
+  /* ============================================================
+     光标 / 输入
+     ============================================================ */
+  function moveCursor(dr, dg){
+    if (!S || S.phase !== 'play') return;
+    const row = Math.min(ROWS - 1, Math.max(0, S.cursor.row + dr));
+    const g = Math.min(COLS * WIDTH - 1, Math.max(0, S.cursor.g + dg));
+    if (row === S.cursor.row && g === S.cursor.g) return;
+    S.cursor.row = row; S.cursor.g = g;
+    paintHl();
+    sfx.key();
+  }
+
+  function activate(){
+    const idx = gToIdx(S.cursor.row, S.cursor.g);
+    const wid = S.cellWord[idx];
+    if (wid >= 0){ guessWord(wid); return; }
+    const pair = findPair(idx);
+    if (pair && !hasLettersBetween(S.cells, S.cellWord, pair.l, pair.r)){
+      useBracket(pair);
+      return;
+    }
+    sfx.tap();   // 点到普通乱码 / 含单词的无效括号：静默轻响，不做任何惩罚
+  }
+
+  function onConfirm(){
+    if (!S) return;
+    if (S.phase === 'won'){
+      if (performance.now() > skipUntil) nextRound();
+      return;
+    }
+    if (S.phase !== 'play') return;
+    activate();
+  }
+
+  function showOverlay(kind, info){
+    overlayEl.classList.add('show');
+    if (kind === 'won'){
+      const gain = info ? info.gain : 0;
+      const rec = !!(info && info.rec);
+      ovBig.textContent = 'ACCESS GRANTED';
+      ovBig.classList.remove('bad');
+      overlayEl.classList.toggle('record', rec);
+      const parts = '破解 100 + 剩余尝试 ' + (S.attempts * 50) + (S.bracketBonus ? ' + 括号 ' + S.bracketBonus : '');
+      ovSub.innerHTML = '<span class="gain">+' + gain + ' 分</span> · 连胜 <b>' + streak + '</b> · ' + parts
+        + (rec ? ' · <span class="gain">新纪录！</span>' : '')
+        + '<br>终端已破解 · 即将接入下一台终端（按 <b>Enter</b> 跳过）';
+    } else {
+      overlayEl.classList.remove('record');
+      ovBig.textContent = 'TERMINAL LOCKED';
+      ovBig.classList.add('bad');
+      ovSub.innerHTML = 'PLEASE STAND BY';
+    }
+  }
+  function hideOverlay(){ overlayEl.classList.remove('show'); }
+
+  /* ============================================================
+     回合生命周期
+     ============================================================ */
+  function startRound(){
+    clearTimers();
+    hideOverlay();
+    powerOn = true;
+    document.body.classList.remove('power-off');
+    screenEl.classList.remove('off');
+
+    const tier = TIERS[tierIndexForRound(roundNo)];
+    const seed = fixedSeed != null
+      ? hashSeed(fixedSeed + ':' + roundNo)
+      : (((Date.now() & 0x7fffffff) ^ Math.floor(Math.random() * 0x7fffffff)) >>> 0);
+    const rng = makeRng(seed);
+    const count = INT_COUNTS[intLevel - 1];
+    const b = buildBoard(rng, tier, count, intLevel);
+
+    // 初始光标落在第一个乱码格（开机时不预选任何单词，避免 Enter 误提交）
+    let curRow = 0, curG = 0;
+    search:
+    for (let r = 0; r < ROWS; r++){
+      for (let g = 0; g < COLS * WIDTH; g++){
+        if (b.cellWord[gToIdx(r, g)] < 0){ curRow = r; curG = g; break search; }
+      }
+    }
+
+    S = {
+      tier: tier, seed: seed, rng: rng, intLevel: intLevel,
+      len: b.len, wordCount: b.count,
+      cells: b.cells, cellWord: b.cellWord, addr: b.addr,
+      words: b.words, solution: b.solution,
+      attempts: MAX_ATTEMPTS, phase: 'boot',
+      bracketBonus: 0,
+      log: [],
+      cursor: { row: curRow, g: curG },
+      hl: []
+    };
+
+    cellEls = [];
+    setKids(gridEl);
+    setKids(logEl);
+    hdrTitle.textContent = '';
+    hdrSub.textContent = '';
+    attLine.classList.remove('danger');
+    attLine.innerHTML = '';
+    updateHud();
+    flashScreen();
+    fit();
+    bootSequence();
+  }
+
+  /* ---------- 开机自检：标题/提示逐字打出，再刷出两栏内存转储 ---------- */
+  function typeInto(el, text, speed, done){
+    let i = 0;
+    el.textContent = '';
+    const iv = setInterval(function(){
+      i++;
+      el.textContent = text.slice(0, i);
+      if (i % 3 === 0) sfx.type();
+      if (i >= text.length){
+        clearInterval(iv);
+        if (done) done();
+      }
+    }, speed);
+    intervals.push(iv);
+  }
+
+  function bootSequence(){
+    const myS = S;
+    typeInto(hdrTitle, 'AETHER INDUSTRIES (TM) TERMINAL PROTOCOL', 6, function(){
+      if (S !== myS || S.phase !== 'boot') return;
+      typeInto(hdrSub, 'ENTER PASSWORD NOW', 7, function(){
+        if (S !== myS || S.phase !== 'boot') return;
+        typeInto(attLine, MAX_ATTEMPTS + ' ATTEMPT(S) LEFT: ', 8, function(){
+          if (S !== myS || S.phase !== 'boot') return;
+          bootDone();
+        });
+      });
+    });
+  }
+
+  function bootDone(){
+    renderAttempts();
+    renderGrid();
+    renderLog();
+    S.phase = 'play';
+    paintHl();
+    fit();
+  }
+
+  /* ---------- 电源键：关机 / 重新接入一台新终端 ---------- */
+  function setPower(on){
+    if (on){
+      powerOn = true;
+      document.body.classList.remove('power-off');
+      screenEl.classList.remove('off');
+      sfx.powerOn();
+      nextRound();
+      return;
+    }
+    if (S && S.phase === 'locked') return;   // 锁定倒计时期间不可断电跳过
+    powerOn = false;
+    clearTimers();
+    if (S) S.phase = 'off';
+    document.body.classList.add('power-off');
+    screenEl.classList.add('off');
+    overlayEl.classList.remove('show');
+    sfx.powerOff();
+  }
+
+  function nextRound(){
+    roundNo++;
+    startRound();
+  }
+
+  /* ============================================================
+     自适应缩放
+     ============================================================ */
+  // 移动版：始终走 CSS 专版排版（自然纵向流 + 页面滚动），不做整机等比缩放
+  const MOBILE_MQ = window.matchMedia('(max-width: 760px), (max-height: 520px) and (max-width: 1000px)');
+  function fit(){
+    const unit = $('unit');
+    const hudEl = document.querySelector('.hud');
+    if (MOBILE_MQ.matches){
+      // 手机视口：CSS 专版排版自然流动（页面可纵向滚动），不整机缩放；字号用 JS 按同一公式写入（旧内核无 clamp 也生效）
+      const fs = Math.max(13, Math.min(16.5, (window.innerWidth - 44) / 21));
+      $('screen').style.fontSize = fs.toFixed(3) + 'px';
+      unit.style.transform = '';
+      unit.style.width = '';
+      hudEl.style.width = '';
+      return;
+    }
+    // 电脑视口：整机等比缩放适配窗口
+    $('screen').style.fontSize = '';
+    unit.style.transform = 'none';
+    const bezelEl = document.querySelector('.bezel');
+    const bw = Math.ceil(bezelEl.getBoundingClientRect().width);
+    if (bw > 0){
+      unit.style.width = bw + 'px';
+      hudEl.style.width = bw + 'px';
+    }
+    const uw = unit.offsetWidth, uh = unit.offsetHeight;
+    if (!uw || !uh) return;
+    const k = Math.min((window.innerWidth - 18) / uw, (window.innerHeight - 14) / uh);
+    unit.style.transform = 'scale(' + (k > 0 ? k : 0.1) + ')';
+  }
+
+  /* ============================================================
+     事件绑定
+     ============================================================ */
+  function markActed(){ userActed = true; }
+  window.addEventListener('pointerdown', markActed, true);
+  window.addEventListener('touchstart', markActed, true);   // 旧内核无 PointerEvent 时也能解锁音效
+  window.addEventListener('mousedown', markActed, true);
+
+  window.addEventListener('keydown', function(e){
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const k = e.key;
+    if (e.target && e.target.closest && (e.target.closest('.intpanel') || e.target.tagName === 'INPUT')) return;   // 输入框/智力条：不劫持游戏按键
+    userActed = true;
+    if (!powerOn){
+      e.preventDefault();
+      if (!e.repeat) setPower(true);
+      return;
+    }
+    if (k === 'ArrowLeft' || k === 'a' || k === 'A'){ e.preventDefault(); moveCursor(0, -1); }
+    else if (k === 'ArrowRight' || k === 'd' || k === 'D'){ e.preventDefault(); moveCursor(0, 1); }
+    else if (k === 'ArrowUp' || k === 'w' || k === 'W'){ e.preventDefault(); moveCursor(-1, 0); }
+    else if (k === 'ArrowDown' || k === 's' || k === 'S'){ e.preventDefault(); moveCursor(1, 0); }
+    else if (k === 'Enter' || k === ' '){
+      if (e.target && e.target.closest && e.target.closest('button')) return;
+      e.preventDefault();
+      if (e.repeat) return;
+      onConfirm();
+    }
+  });
+
+  gridEl.addEventListener('pointermove', function(e){
+    if (!S || S.phase !== 'play') return;
+    const t = e.target.closest ? e.target.closest('.cell') : null;
+    if (!t) return;
+    const p = idxToPos(+t.dataset.i);
+    if (p.row !== S.cursor.row || p.g !== S.cursor.g){
+      S.cursor.row = p.row; S.cursor.g = p.g;
+      paintHl();
+    }
+  });
+
+  gridEl.addEventListener('click', function(e){
+    if (!S) return;
+    const t = e.target.closest ? e.target.closest('.cell') : null;
+    if (!t) return;
+    if (S.phase === 'won'){ onConfirm(); return; }
+    if (S.phase !== 'play') return;
+    const p = idxToPos(+t.dataset.i);
+    if (p.row !== S.cursor.row || p.g !== S.cursor.g){
+      S.cursor.row = p.row; S.cursor.g = p.g;
+      paintHl();
+    }
+    activate();
+  });
+
+  overlayEl.addEventListener('click', function(){
+    if (S && S.phase === 'won') onConfirm();
+  });
+
+  $('btnSound').addEventListener('click', function(){
+    soundOn = !soundOn;
+    updateHud();
+    if (soundOn) sfx.key();
+    this.blur();
+  });
+
+  screenEl.addEventListener('click', function(){
+    if (!powerOn) setPower(true);
+  });
+
+  powerBtn.addEventListener('click', function(){
+    this.blur();
+    if (powerOn) setPower(false); else setPower(true);
+  });
+
+  intMinus.addEventListener('click', function(){ this.blur(); setInt(intLevel - 1); });
+  intPlus.addEventListener('click', function(){ this.blur(); setInt(intLevel + 1); });
+
+  // 智力方块条：支持按住左右拖动（触屏友好）；松手时才重建棋盘，拖动过程只更新高亮与读数
+  let intDragging = false, intDragChanged = false;
+  function intLevelAtX(clientX){
+    const r = intBlocksEl.getBoundingClientRect();
+    if (!(r.width > 0)) return intLevel;
+    const span = INT_MAX - INT_MIN + 1;
+    const i = Math.floor((clientX - r.left) / (r.width / span));
+    return Math.max(INT_MIN, Math.min(INT_MAX, INT_MIN + i));
+  }
+  function intDragTo(e){
+    const lv = intLevelAtX(e.clientX);
+    if (lv !== intLevel){
+      intLevel = lv;
+      intDragChanged = true;
+      renderInt();
+    }
+  }
+  function endIntDrag(){
+    if (!intDragging) return;
+    intDragging = false;
+    // setPointerCapture 后 click 的 target 会变成整条滑块，这里主动失焦，避免方向键被滑块拦截
+    if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+    if (!intDragChanged) return;
+    intDragChanged = false;
+    roundNo = 1;
+    syncUrl();
+    renderInt();
+    if (userActed) sfx.key();
+    startRound();
+  }
+  intBlocksEl.addEventListener('pointerdown', function(e){
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    userActed = true;
+    intDragging = true; intDragChanged = false;
+    try { this.setPointerCapture(e.pointerId); } catch (err) {}
+    intDragTo(e);
+  });
+  intBlocksEl.addEventListener('pointermove', function(e){
+    if (!intDragging) return;
+    intDragTo(e);
+  });
+  intBlocksEl.addEventListener('pointerup', endIntDrag);
+  intBlocksEl.addEventListener('pointercancel', endIntDrag);
+
+  intBlocksEl.addEventListener('click', function(e){
+    const t = e.target.closest ? e.target.closest('.intblk') : null;
+    if (!t) return;
+    setInt(+t.dataset.lv);
+    if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+  });
+  intBlocksEl.addEventListener('keydown', function(e){
+    userActed = true;
+    const k = e.key;
+    if (k === 'ArrowLeft' || k === 'ArrowDown'){ e.preventDefault(); e.stopPropagation(); setInt(intLevel - 1); }
+    else if (k === 'ArrowRight' || k === 'ArrowUp'){ e.preventDefault(); e.stopPropagation(); setInt(intLevel + 1); }
+    else if (k === 'Home'){ e.preventDefault(); e.stopPropagation(); setInt(INT_MIN); }
+    else if (k === 'End'){ e.preventDefault(); e.stopPropagation(); setInt(INT_MAX); }
+  });
+
+  btnDaily.addEventListener('click', function(){
+    this.blur();
+    fixedSeed = dailySeed();
+    seedInput.value = fixedSeed;
+    roundNo = 1;
+    syncUrl();
+    startRound();
+  });
+
+  seedApply.addEventListener('click', function(){ this.blur(); applySeed(); });
+  seedInput.addEventListener('keydown', function(e){
+    if (e.key === 'Enter'){ e.preventDefault(); seedInput.blur(); applySeed(); }
+    else if (e.key === 'Escape'){ seedInput.value = fixedSeed != null ? fixedSeed : ''; seedInput.blur(); }
+  });
+
+  window.addEventListener('resize', fit);
+
+  /* ============================================================
+     启动
+     ============================================================ */
+  // 探测 flex 容器 gap（旧内核会忽略它）：不支持时给 body 加 nogap，用 margin 兜底
+  (function(){
+    try{
+      const f = document.createElement('div');
+      f.style.cssText = 'display:flex;position:absolute;visibility:hidden;left:-9999px;gap:10px';
+      const a = document.createElement('i'); a.style.cssText = 'width:10px;height:1px';
+      const b2 = document.createElement('i'); b2.style.cssText = 'width:10px;height:1px';
+      f.appendChild(a); f.appendChild(b2); document.body.appendChild(f);
+      const noGap = (b2.getBoundingClientRect().left - a.getBoundingClientRect().right) < 5;
+      f.parentNode.removeChild(f);
+      if (noGap) document.body.classList.add('nogap');
+    }catch(err){}
+  })();
+
+  seedInput.value = fixedSeed != null ? fixedSeed : '';
+  lockAuthor();
+  buildIntBlocks();
+  renderInt();
+  loadRecords();
+  roundNo = 1;
+  startRound();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ fit(); });
+
+  // 供自动化测试读取（不影响游戏）
+  window.__aetherDebug = {
+    state: function(){ return S; },
+    stats: function(){ return stats; },
+    nextRound: function(){ nextRound(); },
+    buildBoard: function(seed, tierIdx, override){
+      const ov = override || {};
+      const tier = (ov.minL != null) ? { minL: ov.minL, maxL: ov.maxL } : (TIERS[tierIdx | 0] || TIERS[0]);
+      const lv = ov.int != null ? Math.max(INT_MIN, Math.min(INT_MAX, ov.int | 0)) : intLevel;
+      const count = ov.count != null ? ov.count : INT_COUNTS[lv - 1];
+      return buildBoard(makeRng(seed >>> 0), tier, count, lv);
+    },
+    boardOnce: function(seed, len, count){ return buildBoardOnce(makeRng(seed >>> 0), { minL: len, maxL: len }, count); },
+    fairness: function(ws){ return boardFairness(ws.map(function(w){ return { w: w }; })); },
+    intCounts: INT_COUNTS.slice(),
+    intMinSafe: INT_MIN_SAFE.slice(),
+    int: function(lv){ if (lv !== undefined) setInt(lv); return intLevel; },
+    record: function(){
+      return { streak: streak, score: score, stats: { won: stats.won, lost: stats.lost },
+               best: { streak: best.streak, score: best.score, round: best.round },
+               dailyBest: dailyTodayBest(), dailySeed: dailySeed(),
+               storage: (function(){ try { return localStorage.getItem(SAVE_KEY); } catch (err) { return null; } })() };
+    },
+    clearRecords: function(){ try { localStorage.removeItem(SAVE_KEY); } catch (err) {} }
+  };
+  // 作者信息只读暴露（非 writable / 非 configurable），运行时脚本改不动
+  try {
+    Object.defineProperty(window.__aetherDebug, 'author', { value: AUTHOR, writable: false, configurable: false, enumerable: true });
+    Object.defineProperty(window, '__AETHER_AUTHOR__', { value: AUTHOR, writable: false, configurable: false, enumerable: false });
+  } catch (err) {}
+})();
+</script>
+</body>
+</html>
