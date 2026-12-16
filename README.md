@@ -10,7 +10,7 @@
 
 - 直接双击打开 `index.html`（或手机浏览器打开同一个文件）。
 - 发布到 GitHub Pages 后，访问 `https://<你的用户名>.github.io/<仓库名>/` 即可。
-- 旧链接 `mobile.html` 会 0 秒跳转到 `index.html`（新版本已把手机排版合并进单一入口）。
+- `index.html` 是唯一推荐入口（电脑/手机自动切换排版）；`mobile.html` 保留为**内容相同的自包含副本**，兼容旧链接以及在微信里直接打开本地文件（不依赖相对跳转，离线也能用）。
 
 ## 玩法规则
 
@@ -59,7 +59,7 @@
 
 ```
 index.html                 唯一入口（电脑 + 手机响应式，构建产物，可直接部署）
-mobile.html                旧链接兼容跳转页（→ index.html）
+mobile.html                旧链接兼容副本（与 index.html 内容相同，自包含）
 docs/                      README 截图
 _src/template.html         页面模板（样式 + 逻辑）
 _src/words_src.txt         纯英文词表（4–12 字母，4,406 个，每行一个）

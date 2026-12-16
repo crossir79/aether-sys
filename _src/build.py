@@ -39,21 +39,8 @@ out_path.write_text(out, encoding="utf-8")
 print(out_path.name, "written:", out_path, len(out.encode("utf-8")), "bytes")
 print("word counts:", {k: len(v.split(" ")) for k, v in bank.items()})
 
-# old links: mobile.html -> index.html (responsive, picks mobile layout automatically)
-redirect = """<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="author" content="WangZhenlin">
-<title>AETHER-SYS · 正在进入…</title>
-<meta http-equiv="refresh" content="0; url=index.html">
-<script>location.replace('index.html' + location.search + location.hash);</script>
-</head>
-<body style="background:#050a06;color:#9dffbf;font-family:monospace;padding:24px">
-<p>正在进入 <a href="index.html" style="color:#4cff89">AETHER-SYS</a> …</p>
-</body>
-</html>
-"""
-(root / "mobile.html").write_text(redirect, encoding="utf-8")
-print("mobile.html  written: redirect -> index.html")
+# legacy entry: mobile.html is a self-contained copy, NOT a redirect.
+# WeChat / file managers may open local files through content:// URIs where a
+# relative redirect to index.html cannot be resolved ("无法访问").
+(root / "mobile.html").write_text(out, encoding="utf-8")
+print("mobile.html  written: standalone copy of index.html")

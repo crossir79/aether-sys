@@ -62,9 +62,10 @@ const read = p => fs.readFileSync(path.join(ROOT, p), 'utf8');
     await p.goto(__MOBILE_URL + '?seed=123563&mute=1');
     await p.waitForURL(/\/index\.html\?seed=123563&mute=1$/, { timeout: 5000 }).catch(() => {});
     await waitPlay(p); await p.waitForTimeout(200);
-    const d = await p.evaluate(() => ({ url: location.pathname.split('/').pop() + location.search, title: document.title, tf: document.getElementById('unit').style.transform, font: parseFloat(getComputedStyle(document.getElementById('screen')).fontSize), overflowX: document.documentElement.scrollWidth > innerWidth, author: document.getElementById('authorCredit').textContent }));
-    console.log('mobile.html redirect:', JSON.stringify(d));
-    check('旧链接 mobile.html 自动跳到 index.html 且保留参数，手机视口走手机排版', d.url === 'index.html?seed=123563&mute=1' && d.title.includes('AETHER-SYS') && d.tf === '' && d.font >= 13 && d.font <= 16.5 && !d.overflowX && d.author === '作者：WangZhenlin' && errs.length === 0, JSON.stringify(d) + ' errs=' + errs.join(';'));
+    const d = await p.evaluate(() => ({ url: location.pathname.split('/').pop() + location.search, same: document.documentElement.outerHTML.length === 0 ? false : true, title: document.title, tf: document.getElementById('unit').style.transform, font: parseFloat(getComputedStyle(document.getElementById('screen')).fontSize), overflowX: document.documentElement.scrollWidth > innerWidth, author: document.getElementById('authorCredit').textContent }));
+    d.same = fs.readFileSync(path.join(ROOT, 'mobile.html'), 'utf8') === fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+    console.log('mobile.html standalone:', JSON.stringify({ ...d, same: d.same }));
+    check('旧链接 mobile.html 为自包含副本（与 index.html 逐字节相同），手机视口直接可玩', d.url === 'mobile.html?seed=123563&mute=1' && d.same && d.title.includes('AETHER-SYS') && d.tf === '' && d.font >= 13 && d.font <= 16.5 && !d.overflowX && d.author === '作者：WangZhenlin' && errs.length === 0, JSON.stringify(d) + ' errs=' + errs.join(';'));
     await ctx.close();
   }
   await browser.close();
