@@ -101,7 +101,7 @@ node legal_check.js    # 公开版合规检查（无第三方商标/字体信息
 - 游戏代码：MIT License，见 [LICENSE](LICENSE)。
 - 字体：[Share Tech Mono](https://fonts.google.com/specimen/Share+Tech+Mono)（Copyright (c) 2012 Carrois Type Design, Ralph du Carrois），SIL Open Font License 1.1，全文见 [OFL-ShareTechMono.txt](OFL-ShareTechMono.txt)，已内嵌进单文件页面。
 - 词表：4,406 个 4–12 字母通用英文单词，已剔除与商业游戏 IP 相关的专有造词。
-- 作者：**WangZhenlin**（页面署名固定不可编辑）
+- 作者：**WangZhenlin**
 
 ## 声明
 
